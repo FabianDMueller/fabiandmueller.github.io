@@ -16,8 +16,7 @@ knitr::include_graphics("images/soundpics/all_black.png")
 
 
 <div style="text-align: justify;font-size: .9em;">
-With our music quartet,  <i>Echtzeit</i>, we aimed to harmonize the lively essence of acoustic music with the technical possibilities of electronic music.
-Drawing inspiration from jazz virtuosos such as Brad Mehldau and drummers like Jojo Mayers, we've crafted a unique sound that blends the rhythmic intensity of drum n bass with the complex harmonies of jazz.
+With our quartet, <i>Echtzeit</i>, we explored how acoustic improvisation and electronic production could coexist in a live setting. Drawing inspiration from artists such as Brad Mehldau and drummer Jojo Mayer, the project combines the rhythmic intensity of drum and bass with the harmonic language of jazz.
 </div>
 
 

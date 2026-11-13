@@ -21,7 +21,7 @@
 <style type="text/css">code{white-space: pre;}</style>
 <style type="text/css" data-origin="pandoc">
 pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span { line-height: 1.25; }
 pre > code.sourceCode > span:empty { height: 1.2em; }
 .sourceCode { overflow: visible; }
 code.sourceCode > span { color: inherit; text-decoration: inherit; }
@@ -32,7 +32,7 @@ div.sourceCode { overflow: auto; }
 }
 @media print {
 pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
 }
 pre.numberSource code
   { counter-reset: source-line 0; }
@@ -2254,9 +2254,25 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     --bkgd-color:       #0F2E3D;
   }
 
+  /* Keep the small profile link visible beside the site title. */
+  .distill-site-header .logo img {
+    display: inline-block;
+  }
+
+  @media screen and (max-width: 768px) {
+    .distill-site-header a.logo {
+      display: inline-block;
+    }
+  }
+
   /*-- Additional custom styles --*/
   /* Add any additional CSS rules below   
   */
+
+  /* Keep page openings clear of the persistent navigation bar. */
+  d-article {
+    padding-top: 1.75rem;
+  }
 
 
 
@@ -2450,7 +2466,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <header class="header header--fixed" role="banner">
 <nav class="distill-site-nav distill-site-header">
 <div class="nav-left">
-<a class="logo" href="contact.html">
+<a class="logo" href="https://www.youtube.com/watch?v=NUYvbT6vTPs&amp;t=14s">
 <img src="me2.png" alt="Logo"/>
 </a>
 <a href="index.html" class="title">Fabian D. Mueller</a>
@@ -2463,12 +2479,12 @@ Science
 <span class="down-arrow">&#x25BE;</span>
 </button>
 <div class="nav-dropdown-content">
-<a href="hallucinations.html">Hallucinations Explained</a>
-<a href="psychosis.html">Perception in Psychosis</a>
+<a href="psychosis.html">Visual Distortions in Psychosis</a>
 <a href="fearless.html">Fearless Speech</a>
+<a href="speechcoach.html">VR Speech Coaching</a>
+<a href="BioFB.html">Slow-Paced Breathing in VR</a>
+<a href="MRI.html">VR Training for MRI Anxiety</a>
 <a href="scismile.html">SciSmile</a>
-<a href="BioFB.html">Guided Breathing</a>
-<a href="MRI.html">Fearless MRI</a>
 </div>
 </div>
 <div class="nav-dropdown">
@@ -2478,15 +2494,28 @@ Arts
 <span class="down-arrow">&#x25BE;</span>
 </button>
 <div class="nav-dropdown-content">
-<a href="hoffman.html">Hoffmans's Ride</a>
+<a href="nova.html">n0va.Silo / LightLab</a>
+<a href="hoffman.html">Hofmann's First Ride</a>
 <a href="stages.html">Scenic Architecture</a>
 <a href="plexus.html">Sound Figures</a>
 <a href="echtzeit.html">Echtzeit</a>
-<a href="music.html">Brüders et al.</a>
+<a href="music.html">Strollology</a>
 <a href="LiveSet.html">LiveSet</a>
 </div>
 </div>
-<a href="https://github.com/FabianMuellerMCN">
+<div class="nav-dropdown">
+<button class="nav-dropbtn">
+Teaching
+ 
+<span class="down-arrow">&#x25BE;</span>
+</button>
+<div class="nav-dropdown-content">
+<a href="teaching.html">Psychological Reality</a>
+<a href="hallucinations.html">Hallucinations Explained</a>
+</div>
+</div>
+<a href="contact.html">About</a>
+<a href="https://github.com/FabianDMueller">
 <i class="fa fa-github fa-lg" aria-hidden="true"></i>
 </a>
 <a href="https://osf.io/mju4f">
@@ -2517,7 +2546,7 @@ Arts
 <p><img src="images/soundpics/noedark.png" width="100%" /></p>
 </div>
 <div style="text-align: justify;font-size: .9em;">
-<p>With <a href="https://soundcloud.com/noe-w">Noe Weigl</a>, who introduced me to and taught me a lot about electronic music production, we checked out how we could perform semi-life electronic music using analog drum machines (Analog Rytm), analog (Novation Peak, Sub 37) and virtual (mostly Diva &amp; friends) Synthesizers, and Ableton Live.
+<p>With <a href="https://soundcloud.com/noe-w">Noe Weigl</a>, who introduced me to electronic music production, I explored how to perform semi-live electronic music using analog drum machines (Analog Rytm), analog synthesizers (Novation Peak and Sub 37), virtual synthesizers, and Ableton Live.
 <br></p>
 </div>
 <div style="text-align: center; font-size: .6em; color: #666; margin-top: 0em; margin-bottom: 1em;">
@@ -2581,8 +2610,7 @@ table {
 <!--/radix_placeholder_appendices-->
 <!--radix_placeholder_navigation_after_body-->
 <div class="distill-site-nav distill-site-footer">
-<p>© Copyright 2024 Fabian D. Mueller. Hosted by GitHub Pages. Last
-updated: July 31, 2024.</p>
+<p>© Copyright 2026 Fabian D. Mueller. Hosted by GitHub Pages.</p>
 </div>
 <!--/radix_placeholder_navigation_after_body-->
 

@@ -1,0 +1,255 @@
+---
+title: "VR Speech Coaching"
+---
+
+<div class="speechcoach-title">
+VR-Based Speech Coaching
+</div>
+
+<div class="speechcoach-question">
+Can a two-week VR-based coaching and practice program improve speech-delivery performance?
+</div>
+
+<div class="speechcoach-lead">
+We are testing this question in a randomized controlled trial. Data collection is underway.
+</div>
+
+<div class="section-title">
+The training program
+</div>
+
+<div class="program-feature-grid">
+<div class="program-feature">
+<img src="images/speechcoach_award_winning_speaker.png" alt="Instructional coaching video featuring an award-winning speaker">
+<div class="program-feature-copy">
+<h3>Coaching from an award-winning speaker</h3>
+<p>Short instructional videos provide practical guidance on voice, eye contact, facial expression, gestures, posture, and movement.</p>
+</div>
+</div>
+
+<div class="program-feature">
+<img src="images/speechcoach_vr_practice.png" alt="A virtual audience used for practicing a presentation in VR">
+<div class="program-feature-copy">
+<h3>Practicing your talk in VR</h3>
+<p>Participants repeatedly practice their own talk in front of a virtual audience, focusing on delivery rather than speech content.</p>
+</div>
+</div>
+</div>
+
+<hr>
+
+<div class="section-title">
+How the study works
+</div>
+
+<div class="section-copy">
+Participants deliver the same three-minute pitch before and after the two-week study period. They are randomly assigned either to the VR program, completed at home for approximately 10–20 minutes per day, or to a practice-as-usual control group. Two trained raters who are unaware of group and time point independently assess the recorded pitches.
+</div>
+
+<div class="study-flow" aria-label="Study flow">
+<div class="flow-step"><span class="flow-number">1</span><strong>Baseline</strong><small>Three-minute pitch</small></div>
+<div class="flow-arrow" aria-hidden="true">→</div>
+<div class="flow-step"><span class="flow-number">2</span><strong>Random allocation</strong><small>VR program or practice as usual</small></div>
+<div class="flow-arrow" aria-hidden="true">→</div>
+<div class="flow-step"><span class="flow-number">3</span><strong>Two weeks</strong><small>Coaching and repeated practice</small></div>
+<div class="flow-arrow" aria-hidden="true">→</div>
+<div class="flow-step"><span class="flow-number">4</span><strong>Final pitch</strong><small>Independent, blinded ratings</small></div>
+</div>
+
+<div class="outcome-note">
+The primary outcome is observer-rated speech-delivery performance. We also assess confidence, adherence, usability, acceptability, and VR tolerability.
+</div>
+
+<hr>
+
+<div class="section-title">
+Study flyer
+</div>
+
+<a class="flyer-link" href="images/VR_SpeechCoach_Flyer.png" target="_blank" aria-label="Open the study flyer at full size">
+<img class="study-flyer" src="images/VR_SpeechCoach_Flyer.png" alt="Recruitment flyer for the ongoing VR speech coaching study">
+</a>
+</div>
+
+<style>
+d-title {
+  display: none;
+}
+
+d-article {
+  --speechcoach-ink: #0f2e3d;
+  --speechcoach-muted: #66757d;
+  --speechcoach-line: rgba(15, 46, 61, 0.18);
+}
+
+.speechcoach-title {
+  padding-top: 2em;
+  text-align: center;
+  font-family: 'Alata', sans-serif;
+  font-size: 2.2em;
+  line-height: 1.2;
+}
+
+.speechcoach-question {
+  max-width: 850px;
+  margin: 1.35em auto 0;
+  text-align: center;
+  font-family: 'Cardo', serif;
+  font-size: 1.28em;
+  line-height: 1.55;
+}
+
+.speechcoach-lead {
+  max-width: 760px;
+  margin: 1.5em auto 2em;
+  text-align: center;
+  font-size: 1.02em;
+  line-height: 1.7;
+}
+
+.flyer-link {
+  display: block;
+  width: min(100%, 900px);
+  margin: 0 auto;
+}
+
+.study-flyer {
+  display: block;
+  width: 100%;
+  border-radius: 3px;
+}
+
+d-article hr {
+  width: 60%;
+  margin: 3.5em auto;
+}
+
+.section-title {
+  margin-bottom: 0.8em;
+  font-family: 'Alata', sans-serif;
+  font-size: 1.2em;
+}
+
+.section-copy {
+  text-align: justify;
+  line-height: 1.7;
+}
+
+.study-flow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1.25fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 0.55em;
+  align-items: stretch;
+  margin: 2em 0 1.25em;
+}
+
+.flow-step {
+  position: relative;
+  display: flex;
+  min-height: 118px;
+  padding: 1.1em 0.9em 0.9em;
+  flex-direction: column;
+  justify-content: center;
+  border: 1px solid var(--speechcoach-line);
+  border-top: 3px solid var(--speechcoach-ink);
+  background: rgba(15, 46, 61, 0.025);
+  text-align: center;
+}
+
+.flow-number {
+  position: absolute;
+  top: 0.45em;
+  left: 0.55em;
+  color: var(--speechcoach-muted);
+  font-size: 0.72em;
+}
+
+.flow-step strong {
+  font-family: 'Alata', sans-serif;
+  font-size: 0.92em;
+  line-height: 1.35;
+}
+
+.flow-step small {
+  display: block;
+  margin-top: 0.45em;
+  color: var(--speechcoach-muted);
+  font-size: 0.78em;
+  line-height: 1.4;
+}
+
+.flow-arrow {
+  align-self: center;
+  color: var(--speechcoach-muted);
+  font-size: 1.15em;
+}
+
+.outcome-note {
+  color: var(--speechcoach-muted);
+  font-size: 0.9em;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.program-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4em;
+}
+
+.program-feature {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--speechcoach-line);
+  background: #fff;
+}
+
+.program-feature img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.75 / 1;
+  object-fit: cover;
+}
+
+.program-feature-copy {
+  padding: 1.15em 1.2em 1.25em;
+}
+
+.program-feature h3 {
+  margin: 0;
+  font-family: 'Alata', sans-serif;
+  font-size: 1.02em;
+  line-height: 1.4;
+}
+
+.program-feature p {
+  margin: 0.65em 0 0;
+  font-size: 0.92em;
+  line-height: 1.6;
+}
+
+@media (max-width: 760px) {
+  .speechcoach-title {
+    padding-top: 1.4em;
+    font-size: 1.85em;
+  }
+
+  .study-flow {
+    grid-template-columns: 1fr;
+    gap: 0.5em;
+  }
+
+  .flow-step {
+    min-height: 96px;
+  }
+
+  .flow-arrow {
+    transform: rotate(90deg);
+    justify-self: center;
+  }
+
+  .program-feature-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>

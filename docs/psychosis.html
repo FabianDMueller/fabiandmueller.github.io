@@ -21,7 +21,7 @@
 <style type="text/css">code{white-space: pre;}</style>
 <style type="text/css" data-origin="pandoc">
 pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span { line-height: 1.25; }
 pre > code.sourceCode > span:empty { height: 1.2em; }
 .sourceCode { overflow: visible; }
 code.sourceCode > span { color: inherit; text-decoration: inherit; }
@@ -32,7 +32,7 @@ div.sourceCode { overflow: auto; }
 }
 @media print {
 pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
 }
 pre.numberSource code
   { counter-reset: source-line 0; }
@@ -88,26 +88,26 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 
 
   <!--radix_placeholder_meta_tags-->
-  <title>Fabian D. Mueller: Altered Perception in Psychosis</title>
+  <title>Fabian D. Mueller: Visual Distortions in Psychosis</title>
 
 
 
 
   <!--  https://developers.facebook.com/docs/sharing/webmasters#markup -->
-  <meta property="og:title" content="Fabian D. Mueller: Altered Perception in Psychosis"/>
+  <meta property="og:title" content="Fabian D. Mueller: Visual Distortions in Psychosis"/>
   <meta property="og:type" content="article"/>
   <meta property="og:locale" content="en_US"/>
   <meta property="og:site_name" content="Fabian D. Mueller"/>
 
   <!--  https://dev.twitter.com/cards/types/summary -->
   <meta property="twitter:card" content="summary"/>
-  <meta property="twitter:title" content="Fabian D. Mueller: Altered Perception in Psychosis"/>
+  <meta property="twitter:title" content="Fabian D. Mueller: Visual Distortions in Psychosis"/>
 
   <!--/radix_placeholder_meta_tags-->
   <!--radix_placeholder_rmarkdown_metadata-->
 
   <script type="text/json" id="radix-rmarkdown-metadata">
-  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title"]}},"value":[{"type":"character","attributes":{},"value":["Altered Perception in Psychosis"]}]}
+  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title"]}},"value":[{"type":"character","attributes":{},"value":["Visual Distortions in Psychosis"]}]}
   </script>
   <!--/radix_placeholder_rmarkdown_metadata-->
   <!--radix_placeholder_navigation_in_header-->
@@ -2254,9 +2254,25 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     --bkgd-color:       #0F2E3D;
   }
 
+  /* Keep the small profile link visible beside the site title. */
+  .distill-site-header .logo img {
+    display: inline-block;
+  }
+
+  @media screen and (max-width: 768px) {
+    .distill-site-header a.logo {
+      display: inline-block;
+    }
+  }
+
   /*-- Additional custom styles --*/
   /* Add any additional CSS rules below   
   */
+
+  /* Keep page openings clear of the persistent navigation bar. */
+  d-article {
+    padding-top: 1.75rem;
+  }
 
 
 
@@ -2442,7 +2458,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <!--radix_placeholder_front_matter-->
 
 <script id="distill-front-matter" type="text/json">
-{"title":"Altered Perception in Psychosis","authors":[]}
+{"title":"Visual Distortions in Psychosis","authors":[]}
 </script>
 
 <!--/radix_placeholder_front_matter-->
@@ -2450,7 +2466,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <header class="header header--fixed" role="banner">
 <nav class="distill-site-nav distill-site-header">
 <div class="nav-left">
-<a class="logo" href="contact.html">
+<a class="logo" href="https://www.youtube.com/watch?v=NUYvbT6vTPs&amp;t=14s">
 <img src="me2.png" alt="Logo"/>
 </a>
 <a href="index.html" class="title">Fabian D. Mueller</a>
@@ -2463,12 +2479,12 @@ Science
 <span class="down-arrow">&#x25BE;</span>
 </button>
 <div class="nav-dropdown-content">
-<a href="hallucinations.html">Hallucinations Explained</a>
-<a href="psychosis.html">Perception in Psychosis</a>
+<a href="psychosis.html">Visual Distortions in Psychosis</a>
 <a href="fearless.html">Fearless Speech</a>
+<a href="speechcoach.html">VR Speech Coaching</a>
+<a href="BioFB.html">Slow-Paced Breathing in VR</a>
+<a href="MRI.html">VR Training for MRI Anxiety</a>
 <a href="scismile.html">SciSmile</a>
-<a href="BioFB.html">Guided Breathing</a>
-<a href="MRI.html">Fearless MRI</a>
 </div>
 </div>
 <div class="nav-dropdown">
@@ -2478,15 +2494,28 @@ Arts
 <span class="down-arrow">&#x25BE;</span>
 </button>
 <div class="nav-dropdown-content">
-<a href="hoffman.html">Hoffmans's Ride</a>
+<a href="nova.html">n0va.Silo / LightLab</a>
+<a href="hoffman.html">Hofmann's First Ride</a>
 <a href="stages.html">Scenic Architecture</a>
 <a href="plexus.html">Sound Figures</a>
 <a href="echtzeit.html">Echtzeit</a>
-<a href="music.html">Brüders et al.</a>
+<a href="music.html">Strollology</a>
 <a href="LiveSet.html">LiveSet</a>
 </div>
 </div>
-<a href="https://github.com/FabianMuellerMCN">
+<div class="nav-dropdown">
+<button class="nav-dropbtn">
+Teaching
+ 
+<span class="down-arrow">&#x25BE;</span>
+</button>
+<div class="nav-dropdown-content">
+<a href="teaching.html">Psychological Reality</a>
+<a href="hallucinations.html">Hallucinations Explained</a>
+</div>
+</div>
+<a href="contact.html">About</a>
+<a href="https://github.com/FabianDMueller">
 <i class="fa fa-github fa-lg" aria-hidden="true"></i>
 </a>
 <a href="https://osf.io/mju4f">
@@ -2501,7 +2530,7 @@ Arts
 <!--/radix_placeholder_site_before_body-->
 
 <div class="d-title">
-<h1>Altered Perception in Psychosis</h1>
+<h1>Visual Distortions in Psychosis</h1>
 
 <!--radix_placeholder_categories-->
 <!--/radix_placeholder_categories-->
@@ -2510,8 +2539,11 @@ Arts
 
 
 <div class="d-article">
-<div style="text-align: center; padding-top: 4em; font-size: 1.5em; font-family: &#39;Cardo&#39;, serif;">
-<p>“In our opinion, prevention of psychosis in the pre-psychotic precursor stages is possible.”</p>
+<div style="text-align: center; padding-top: 2em; font-size: 2.2em; font-family: &#39;Alata&#39;, sans-serif;">
+<p>Visual Distortions in Psychosis</p>
+</div>
+<div style="text-align: center; padding-top: 2.5em; font-size: 1.3em; font-family: &#39;Cardo&#39;, serif;">
+<p>“Prevention of psychosis in the pre-psychotic precursor stages is possible.”</p>
 </div>
 <div style="text-align: right; padding-top: 0.5em; font-size: 1em; font-family: &#39;Cardo&#39;, serif;">
 <p>— Gerd Huber, 1987</p>
@@ -2557,7 +2589,7 @@ Although the experience of looking at the Mona Lisa is an obvious illustration, 
 <p><img src="images/distortions2.png" width="100%" /></p>
 </div>
 <div style="text-align: justify; font-size: 1.1em;">
-<p><br> Visual distortions in individuals at high risk for psychosis are associated with a poor prognosis, including conversion to full-blown psychosis. We have collaborated with <a href="https://www.symmetric-vision.xyz/">Symmetric Vision</a>, a visual artist, to simulate some of the most commonly reported visual distortions in virtual reality (VR). Here we display a set of six visual distortions, comprising alterations in brightness, metachromopsia (color alterations), visual patterns, pseudo-movement, and peripheral shadows.</p>
+<p><br> Visual distortions in individuals at high risk for psychosis are associated with a poor prognosis, including conversion to full-blown psychosis. We have collaborated with <a href="https://www.symmetric-vision.xyz/">Symmetric Vision</a>, a visual artist, to simulate some of the most commonly reported visual distortions in virtual reality (VR). Here we display a set of six visual distortions, comprising alterations in brightness, metachromopsia (color alterations), visual patterns, pseudo-movement, and peripheral shadows. The study was <a href="https://osf.io/jfphv/" target="_blank">preregistered on the Open Science Framework</a>, and the resulting manuscript is available as an <a href="https://doi.org/10.31234/osf.io/pfy6u_v2" target="_blank">OSF preprint</a>.</p>
 <br>
 </div>
 <!--  <div style="text-align: justify;font-size: .7em; line-height: 1.7; "> -->
@@ -2571,7 +2603,7 @@ Although the experience of looking at the Mona Lisa is an obvious illustration, 
 <p>On the clinical side …</p>
 </div>
 <div style="text-align: justify; font-size: 1em;">
-Based on these VR simulations, we have developed a <a href="https://redcap.research.yale.edu/surveys/?s=5778BwMMjiwuGUC6">Visual Distortion Screener</a> to show these simulations both on a computer screen and in VR. The screener is designed to assess experiences of visual distortions in patients on the psychosis spectrum by providing visual illustrations. Unlike earlier measures, our novel semi-structured interview does not rely on verbal descriptions of visual phenomena, which could hinder accurate reporting of experienced symptoms.
+Based on these VR simulations, we have developed a <a href="https://redcap.research.yale.edu/surveys/?s=5778BwMMjiwuGUC6">Visual Distortion Screener</a> to show these simulations both on a computer screen and in VR. The screener is designed to assess experiences of visual distortions in patients on the psychosis spectrum by providing visual illustrations. Unlike earlier measures, our novel semi-structured interview does not rely on verbal descriptions of visual phenomena, which could hinder accurate reporting of experienced symptoms. A detailed description and initial evaluation of the VDS are available as an <a href="https://doi.org/10.31234/osf.io/gqr5c_v1" target="_blank">OSF preprint</a>, and the screen-based materials are available in the <a href="https://osf.io/dguat/" target="_blank">OSF repository</a>.
 <br>
 </div>
 <p><br></p>
@@ -2580,6 +2612,18 @@ Based on these VR simulations, we have developed a <a href="https://redcap.resea
 </div>
 <div style="text-align: justify;font-size: 1em; line-height: 1.7; ">
 <p>After showing the videos, the screener asks the user to briefly describe the visual distortion to confirm that it was correctly recognized. Subsequently, the screener asks, “Have you seen something like this in your everyday life?” If the participant endorses having experienced the distortion, they will be asked a set of questions probing the frequency, duration, intrusiveness, and distress of the distortion within the past month and during the “worst time.”</p>
+</div>
+<div class="research-output">
+<div class="research-output-meta">
+Poster · SGPP Annual Congress 2025
+</div>
+<div class="research-output-title">
+<a href="pdf/Poster_Visual_Distortion_Screener_SGPP_2025.pdf" target="_blank">Visual Distortion Screener: A Video-based Instrument for Assessing Visual Distortions in Psychosis</a>
+</div>
+<div class="research-output-note">
+This work received the <a href="https://www.psy-congress.ch/custom/media/SGP25/PSY_Kongress_2025.pdf" target="_blank">Poster Prize</a> at the 2025 Annual Congress of the Swiss Society of Psychiatry and Psychotherapy (SGPP) in Basel.
+</div>
+<p><a class="research-output-link" href="pdf/Poster_Visual_Distortion_Screener_SGPP_2025.pdf" target="_blank">Open poster →</a></p>
 </div>
 <hr style="width:60%;">
 <!-- <div style="text-align: center; padding-top: 4em; font-size: 1.5em; font-family: 'Cardo', serif;"> -->
@@ -2603,22 +2647,47 @@ Two-Interval Forced-Choice (2-IFC) Task, isolating visual sensitivity from cogni
 Perceptual Uncertainty Task, inducing false percepts by varying perceptual uncertainty over time.
 </li>
 </ul>
+<div class="research-output-grid">
+<div class="research-output">
+<div class="research-output-meta">
+Article · In press
+</div>
+<div class="research-output-title">
+<a href="https://doi.org/10.31234/osf.io/pfy6u_v2" target="_blank">The Perception of Visual Distortions in Virtual Reality and Their Association with Psychosis-Relevant Traits</a>
+</div>
+<div class="research-output-note">
+In press at <a href="https://academic.oup.com/schizophreniabulletin" target="_blank"><em>Schizophrenia Bulletin</em></a>.
+</div>
+</div>
+<div class="research-output">
+<div class="research-output-meta">
+Poster · SIRS 2026
+</div>
+<div class="research-output-title">
+<a href="pdf/Poster_Visual_Distortions_Mechanisms_SIRS_2026.pdf" target="_blank">The Perception of Visual Distortions in Virtual Reality and Their Association with Psychosis-Relevant Traits</a>
+</div>
+<div class="research-output-note">
+This research received the <a href="https://www.upk.ch/ueber-uns/news/newsmeldung/forschungstag-upk-2025" target="_blank">Best Poster Award at the 2025 UPK Research Day</a>.
+</div>
+<p><a class="research-output-link" href="pdf/Poster_Visual_Distortions_Mechanisms_SIRS_2026.pdf" target="_blank">Open poster →</a></p>
+</div>
+</div>
 <hr style="width:60%;">
 <div class="layout-chunk" data-layout="l-body">
 <p><img src="images/NS.png" width="795" /></p>
 </div>
 <div style="text-align: justify;font-size: 1em; line-height: 1.7; ">
-<p>With the Naïve Detection Task, we assess spontaneous false percepts and perceptual sensitivity in detecting an unknown visual distortion in naturalistic VR scenarios. To do this, participants are placed in a VR environment for two minutes and their task is to report, as soon as they believe that something has changed. Importantly, participants do not know about the following task structure. For the initial 30 seconds of the task, no changes are introduced to capture potential false (imagined) change detections. Then, one of the visual distortion is faded in gradually over 90 seconds to measure at what itensity the target distortions is correctly identified. Throughout this task, we record all button presses, and corresponding verbal reports as well as gaze behavior as a measure of visual exploration.</p>
+<p>With the Naïve Detection Task, we assess spontaneous false percepts and perceptual sensitivity in detecting an unknown visual distortion in naturalistic VR scenarios. Participants are placed in a VR environment for two minutes and asked to report as soon as they believe something has changed. Importantly, they do not know the task structure. During the first 30 seconds, no changes are introduced, allowing us to capture potential false—or imagined—change detections. A visual distortion is then gradually introduced over 90 seconds to measure the intensity at which it is correctly identified. Throughout the task, we record button presses, verbal reports, and gaze behavior as a measure of visual exploration.</p>
 </div>
 <hr style="width:60%;">
 <div style="text-align: justify;font-size: 1em; line-height: 1.7; ">
-<p>A drawback of the Naïve Detection Task is that, that we cannot discriminate perceptual sensitivity from change blindness, memory effects or cognitive response tendencies, like differing decision criteria. And these will likely contribute to the assessment of sensitivity with this task. So, to rule out such confounding variables, in the next task, we determine sensitivity in terms of perceptual thresholds.</p>
+<p>A limitation of the Naïve Detection Task is that it cannot fully distinguish perceptual sensitivity from change blindness, memory effects, or response tendencies such as differing decision criteria. To reduce these potential confounds, the next task estimates sensitivity in terms of perceptual thresholds.</p>
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <p><img src="images/2ifc.png" width="1036" /></p>
 </div>
 <div style="text-align: justify;font-size: 1em; line-height: 1.7; ">
-<p>The Two-Interval Forced-Choice (2-IFC) Task is aimed at isolating visual sensitivity from cognitive bias using a psychophysical procedure. In this task, we present participants with a distortion either in the first or the second half of a trial. After each trial, participants have to decide whether the change was present in the first or the second half. This task is combined with an adaptive staircase procedure that estimates the threshold after each response and presents this estimated intensity in the next trial. This process is repeated until, after around 50 trials, we obtain relatively robust threshold estimates as a cleaner measure of perceptual sensitivity towards the visual distortions.</p>
+<p>The Two-Interval Forced-Choice (2-IFC) Task is designed to isolate visual sensitivity from cognitive bias using a psychophysical procedure. Participants encounter a distortion in either the first or second half of each trial and then indicate when the change occurred. An adaptive staircase procedure updates the estimated threshold after every response and uses that intensity in the next trial. After approximately 50 trials, the procedure provides a relatively robust estimate of perceptual sensitivity to visual distortions.</p>
 </div>
 <hr style="width:60%;">
 <div class="layout-chunk" data-layout="l-body">
@@ -2629,38 +2698,65 @@ Perceptual Uncertainty Task, inducing false percepts by varying perceptual uncer
 <div class="layout-chunk" data-layout="l-body">
 <p><img src="images/PUT2.png" width="574" style="display: block; margin: auto;" /></p>
 </div>
-<p>Additionally, we also want to look into implicitly learned frequency expectations. Therefore, unknown to the participants, we’re using a block design. In the first 5 minutes in VR, there are many distortions that can be clearly seen. In the second 5 minutes, there are much fewer detectable distortions. And we want to investigate if or how perceiving a higher frequency of distortions in the first 5 minutes carries over to the second block, where much fewer perceivable distortions are shown.</p>
-</div>
-<hr style="width:60%;">
-<div style="text-align: left; padding-top: 0em; font-size: 1.2em; font-family: &#39;Alata&#39;, sans-serif;">
-<p>Ongoing Studies</p>
-</div>
-<div style="text-align: justify; font-size: 1em; line-height: 1.7;">
-<p>We are currently conducting two studies to investigate the perceptual factors underlying visual disturbances. One study involves general population participants, and the other includes participants at high risk for psychosis. With our three novel perceptual decision-making tasks in VR, we aim to dissect participant-specific sensitivity to psychosis-like visual distortions and cognitive bias towards false percepts. We are further examining gaze behavior in relation to our behavioral task outcomes and relating these outcomes to self-reported psychosis-like experiences in healthy participants or symptoms in patients, respectively.</p>
-<div class="layout-chunk" data-layout="l-body">
-<p><img src="images/studies.png" width="100%" /></p>
-</div>
-<div style="text-align: center; font-size: 1em; line-height: 1.7;">
-<p>Below is the flyer for our ongoing general population study. Visit the
-<a href="https://mcn.unibas.ch/de/laufende-studien/convergence-2024/#c5302" target="_blank" style="text-decoration: none; color: #1a73e8;">study website</a>
-and the
-<a href="https://osf.io/jfphv/" target="_blank" style="text-decoration: none; color: #1a73e8;">OSF preregistration</a>
-for more details.</p>
-</div>
-<hr style="width:60%;">
-<div class="layout-chunk" data-layout="l-body">
-<p><img src="images/ConvergencFlyer.jpg" width="100%" /></p>
-</div>
-<!-- <div style="text-align: justify; padding-top: 0em; font-size: 1.2em; font-family: 'Alata', sans-serif;"> -->
-<!-- Using VR to characterize perceptual factors underlying visual disturbances  -->
-<!-- </div> -->
-<!-- <br> -->
+<p>We also examine implicitly learned expectations about how frequently distortions occur. Without participants’ knowledge, the task uses a block design: the first five minutes contain many clearly visible distortions, whereas the second five minutes contain far fewer detectable distortions. This allows us to test whether exposure to a higher frequency of distortions in the first block influences perception in the second.</p>
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <style type="text/css">
 d-title {
     display: none;
   }
+
+.research-output-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1em;
+  margin: 1.8em 0 0;
+}
+
+.research-output {
+  margin: 1.6em 0;
+  padding: 1.25em 1.35em;
+  border: 1px solid rgba(15, 46, 61, 0.16);
+  border-left: 4px solid #0f2e3d;
+  background: rgba(15, 46, 61, 0.035);
+}
+
+.research-output-grid .research-output {
+  margin: 0;
+}
+
+.research-output-meta {
+  color: #68737a;
+  font-size: 0.72em;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.research-output-title {
+  padding-top: 0.45em;
+  font-family: 'Alata', sans-serif;
+  font-size: 1.02em;
+  line-height: 1.45;
+}
+
+.research-output-note {
+  padding-top: 0.65em;
+  font-size: 0.9em;
+  line-height: 1.55;
+}
+
+.research-output-link {
+  display: inline-block;
+  margin-top: 0.75em;
+  font-family: 'Alata', sans-serif;
+  font-size: 0.82em;
+}
+
+@media (max-width: 700px) {
+  .research-output-grid {
+    grid-template-columns: 1fr;
+  }
+}
 </style>
 </div>
 <div class="sourceCode" id="cb1"><pre class="sourceCode r distill-force-highlighting-css"><code class="sourceCode r"></code></pre></div>
@@ -2679,8 +2775,7 @@ d-title {
 <!--/radix_placeholder_appendices-->
 <!--radix_placeholder_navigation_after_body-->
 <div class="distill-site-nav distill-site-footer">
-<p>© Copyright 2024 Fabian D. Mueller. Hosted by GitHub Pages. Last
-updated: July 31, 2024.</p>
+<p>© Copyright 2026 Fabian D. Mueller. Hosted by GitHub Pages.</p>
 </div>
 <!--/radix_placeholder_navigation_after_body-->
 

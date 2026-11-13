@@ -21,7 +21,7 @@
 <style type="text/css">code{white-space: pre;}</style>
 <style type="text/css" data-origin="pandoc">
 pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span { line-height: 1.25; }
 pre > code.sourceCode > span:empty { height: 1.2em; }
 .sourceCode { overflow: visible; }
 code.sourceCode > span { color: inherit; text-decoration: inherit; }
@@ -32,7 +32,7 @@ div.sourceCode { overflow: auto; }
 }
 @media print {
 pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
 }
 pre.numberSource code
   { counter-reset: source-line 0; }
@@ -88,26 +88,26 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 
 
   <!--radix_placeholder_meta_tags-->
-  <title>Fabian D. Mueller: Hoffman's First Ride</title>
+  <title>Fabian D. Mueller: Hofmann's First Ride</title>
 
 
 
 
   <!--  https://developers.facebook.com/docs/sharing/webmasters#markup -->
-  <meta property="og:title" content="Fabian D. Mueller: Hoffman&#39;s First Ride"/>
+  <meta property="og:title" content="Fabian D. Mueller: Hofmann&#39;s First Ride"/>
   <meta property="og:type" content="article"/>
   <meta property="og:locale" content="en_US"/>
   <meta property="og:site_name" content="Fabian D. Mueller"/>
 
   <!--  https://dev.twitter.com/cards/types/summary -->
   <meta property="twitter:card" content="summary"/>
-  <meta property="twitter:title" content="Fabian D. Mueller: Hoffman&#39;s First Ride"/>
+  <meta property="twitter:title" content="Fabian D. Mueller: Hofmann&#39;s First Ride"/>
 
   <!--/radix_placeholder_meta_tags-->
   <!--radix_placeholder_rmarkdown_metadata-->
 
   <script type="text/json" id="radix-rmarkdown-metadata">
-  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title"]}},"value":[{"type":"character","attributes":{},"value":["Hoffman's First Ride"]}]}
+  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title"]}},"value":[{"type":"character","attributes":{},"value":["Hofmann's First Ride"]}]}
   </script>
   <!--/radix_placeholder_rmarkdown_metadata-->
   <!--radix_placeholder_navigation_in_header-->
@@ -2254,9 +2254,25 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     --bkgd-color:       #0F2E3D;
   }
 
+  /* Keep the small profile link visible beside the site title. */
+  .distill-site-header .logo img {
+    display: inline-block;
+  }
+
+  @media screen and (max-width: 768px) {
+    .distill-site-header a.logo {
+      display: inline-block;
+    }
+  }
+
   /*-- Additional custom styles --*/
   /* Add any additional CSS rules below   
   */
+
+  /* Keep page openings clear of the persistent navigation bar. */
+  d-article {
+    padding-top: 1.75rem;
+  }
 
 
 
@@ -2442,7 +2458,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <!--radix_placeholder_front_matter-->
 
 <script id="distill-front-matter" type="text/json">
-{"title":"Hoffman's First Ride","authors":[]}
+{"title":"Hofmann's First Ride","authors":[]}
 </script>
 
 <!--/radix_placeholder_front_matter-->
@@ -2450,7 +2466,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <header class="header header--fixed" role="banner">
 <nav class="distill-site-nav distill-site-header">
 <div class="nav-left">
-<a class="logo" href="contact.html">
+<a class="logo" href="https://www.youtube.com/watch?v=NUYvbT6vTPs&amp;t=14s">
 <img src="me2.png" alt="Logo"/>
 </a>
 <a href="index.html" class="title">Fabian D. Mueller</a>
@@ -2463,12 +2479,12 @@ Science
 <span class="down-arrow">&#x25BE;</span>
 </button>
 <div class="nav-dropdown-content">
-<a href="hallucinations.html">Hallucinations Explained</a>
-<a href="psychosis.html">Perception in Psychosis</a>
+<a href="psychosis.html">Visual Distortions in Psychosis</a>
 <a href="fearless.html">Fearless Speech</a>
+<a href="speechcoach.html">VR Speech Coaching</a>
+<a href="BioFB.html">Slow-Paced Breathing in VR</a>
+<a href="MRI.html">VR Training for MRI Anxiety</a>
 <a href="scismile.html">SciSmile</a>
-<a href="BioFB.html">Guided Breathing</a>
-<a href="MRI.html">Fearless MRI</a>
 </div>
 </div>
 <div class="nav-dropdown">
@@ -2478,15 +2494,28 @@ Arts
 <span class="down-arrow">&#x25BE;</span>
 </button>
 <div class="nav-dropdown-content">
-<a href="hoffman.html">Hoffmans's Ride</a>
+<a href="nova.html">n0va.Silo / LightLab</a>
+<a href="hoffman.html">Hofmann's First Ride</a>
 <a href="stages.html">Scenic Architecture</a>
 <a href="plexus.html">Sound Figures</a>
 <a href="echtzeit.html">Echtzeit</a>
-<a href="music.html">Brüders et al.</a>
+<a href="music.html">Strollology</a>
 <a href="LiveSet.html">LiveSet</a>
 </div>
 </div>
-<a href="https://github.com/FabianMuellerMCN">
+<div class="nav-dropdown">
+<button class="nav-dropbtn">
+Teaching
+ 
+<span class="down-arrow">&#x25BE;</span>
+</button>
+<div class="nav-dropdown-content">
+<a href="teaching.html">Psychological Reality</a>
+<a href="hallucinations.html">Hallucinations Explained</a>
+</div>
+</div>
+<a href="contact.html">About</a>
+<a href="https://github.com/FabianDMueller">
 <i class="fa fa-github fa-lg" aria-hidden="true"></i>
 </a>
 <a href="https://osf.io/mju4f">
@@ -2501,7 +2530,7 @@ Arts
 <!--/radix_placeholder_site_before_body-->
 
 <div class="d-title">
-<h1>Hoffman’s First Ride</h1>
+<h1>Hofmann’s First Ride</h1>
 
 <!--radix_placeholder_categories-->
 <!--/radix_placeholder_categories-->
@@ -2511,7 +2540,7 @@ Arts
 
 <div class="d-article">
 <div style="text-align: center; padding-top: 2em; font-size: 2.2em; font-family: &#39;Alata&#39;, sans-serif;">
-<p>Hoffman’s First Ride</p>
+<p>Hofmann’s First Ride</p>
 </div>
 <div style="text-align: center; padding-top: 0em; font-size: 1em;">
 <p>Interactive installation presented at the <a href="https://www.bhm.ch/de/ausstellungen/wechselausstellungen/rausch-extase-rush">Rausch - Extase - Rush Exhibition</a>, <br> Historical Museum in Bern.
@@ -2522,12 +2551,12 @@ Arts
 <p><img src="images/hoffman.png" width="100%" /></p>
 </div>
 <div style="text-align: center; font-size: 0.7em; color: #666; margin-top: 0.5em; margin-bottom: 1em;">
-<p>IDEA AND TECHNICAL IMPLEMENTATION: THOMAS MOLL | FILM: FABIAN MÜLLER &amp; RAMONDS JERMAKS |
+<p>IDEA AND TECHNICAL IMPLEMENTATION: THOMAS MOLL | FILM: FABIAN MÜLLER &amp; RAIMONDS JERMAKS |
 RESPONSIBILITY: EXPOFORUM GMBH | CONSTRUCTION IMPLEMENTATION: HISTORICAL MUSEUM BERN</p>
 </div>
 <hr style="width:60%;">
 <div style="text-align: center;font-size: .9em;">
-<p>Partnering with Raimonds Jermaks (<a href="https://www.symmetric-vision.xyz/">Symmetric-Vision</a>), we created an interactive video installation that brings to life Albert Hoffmann’s first LSD trip, an event that occurred quite by accident in his laboratory in Basel. The installation invites participants to mount a bicycle, the pedalling of which triggers a captivating video, in which the visual effects of LSD gradually increase over time. The video is based on the path that Albert Hoffman took on his historic bicycle ride home, a journey during which he became the first human to ever experience the profound effects of LSD. <br><br></p>
+<p>Partnering with Raimonds Jermaks (<a href="https://www.symmetric-vision.xyz/">Symmetric-Vision</a>), we created an interactive video installation based on Albert Hofmann’s first LSD experience, which occurred accidentally in his laboratory in Basel. Visitors mount a bicycle and begin pedaling, which triggers a video in which the visual effects gradually intensify. The video follows the route Hofmann took on his historic bicycle ride home. <br><br></p>
 </div>
 <!-- <br style="line-height:10%;" /> -->
 <div class="layout-chunk" data-layout="l-body">
@@ -2544,7 +2573,7 @@ RESPONSIBILITY: EXPOFORUM GMBH | CONSTRUCTION IMPLEMENTATION: HISTORICAL MUSEUM 
 </iframe>
 <div style="text-align: center; font-size: .9em;">
 <p><br>
-<strong>Disclaimer:</strong> There is much more to psychedelic experiences than just funky visuals. We do not claim that this visualization captures the nature of such.</p>
+<strong>Disclaimer:</strong> Psychedelic experiences involve far more than visual effects. This visualization is an artistic interpretation and does not claim to capture their full nature.</p>
 </div>
 <div class="layout-chunk" data-layout="l-body">
 <style type="text/css">
@@ -2569,8 +2598,7 @@ d-title {
 <!--/radix_placeholder_appendices-->
 <!--radix_placeholder_navigation_after_body-->
 <div class="distill-site-nav distill-site-footer">
-<p>© Copyright 2024 Fabian D. Mueller. Hosted by GitHub Pages. Last
-updated: July 31, 2024.</p>
+<p>© Copyright 2026 Fabian D. Mueller. Hosted by GitHub Pages.</p>
 </div>
 <!--/radix_placeholder_navigation_after_body-->
 

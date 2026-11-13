@@ -1,5 +1,5 @@
 ---
-title: "Hoffman's First Ride"
+title: "Strollology"
 
 ---
 
@@ -25,7 +25,7 @@ Strollology
 
 <div style="text-align: justify; padding-top: 0em; font-size: .8em;" line-height: 1.1;">
 
-Strollology is contemplative cultural and aesthetic method to raise awareness of the conditions of perception of the environment and to expand environmental perception. It is based on experimental reflexive walks and aesthetic interventions. Together with my friends, we often go for expanded sound-walks, in which we share our recent musical discoveries. Each of us puts together a short music set with his/her most recent treasure discoveries. We all press play at the exactly same time (this usually takes a few attempts — but exact synchronization is absolutely essential!), and then we walk and let the music guide our mind while enjoying the beauty of nature. 
+Strollology is a contemplative cultural and aesthetic practice that heightens awareness of how we perceive our surroundings. It is based on reflective walks and small artistic interventions. Together with friends, I organize extended sound walks in which we share recent musical discoveries. Each person prepares a short set; we start them simultaneously and let the combined soundtracks guide the walk and our experience of the landscape.
 </div>
 
 

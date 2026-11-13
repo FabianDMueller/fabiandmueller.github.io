@@ -4,27 +4,33 @@ theme: theme.css
 description: |
   Website
 output_dir: "docs"
+exclude:
+  - iquevion.Rmd
 navbar:
   logo:
     image: me2.png
-    href: contact.html
+    href: "https://www.youtube.com/watch?v=NUYvbT6vTPs&t=14s"
   left:
   right:
     - text: "Science"
       menu:
-        - text: "Hallucinations Explained"
-          href: hallucinations.html
-        - text: "Perception in Psychosis"
+        - text: "Visual Distortions in Psychosis"
           href: psychosis.html
         - text: "Fearless Speech"
           href: fearless.html
-        - text: "Guided Breathing"
+        - text: "VR Speech Coaching"
+          href: speechcoach.html
+        - text: "Slow-Paced Breathing in VR"
           href: BioFB.html
-        - text: "Fearless MRI"
+        - text: "VR Training for MRI Anxiety"
           href: MRI.html
+        - text: "SciSmile"
+          href: scismile.html
     - text: "Arts"
       menu:
-        - text: "Hoffmans's Ride"
+        - text: "n0va.Silo / LightLab"
+          href: nova.html
+        - text: "Hofmann's First Ride"
           href: hoffman.html
         - text: "Scenic Architecture"
           href: stages.html
@@ -32,17 +38,24 @@ navbar:
           href: plexus.html
         - text: "Echtzeit"
           href: echtzeit.html
-        - text: "Brüders et al."
+        - text: "Strollology"
           href: music.html
         - text: "LiveSet"
           href: LiveSet.html
+
+    - text: "Teaching"
+      menu:
+        - text: "Psychological Reality"
+          href: teaching.html
+        - text: "Hallucinations Explained"
+          href: hallucinations.html
+
+    - text: "About"
+      href: contact.html
         
     - icon: fa-github fa-lg
       href: https://github.com/FabianDMueller
     - icon: ai ai-osf fa-lg
       href: https://osf.io/mju4f
 
-output: distill::distill_article 
-
-
-
+output: distill::distill_article

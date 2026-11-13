@@ -1,12 +1,12 @@
 ---
-title: "Hoffman's First Ride"
+title: "Hofmann's First Ride"
 
 ---
 
 
 <div style="text-align: center; padding-top: 2em; font-size: 2.2em; font-family: 'Alata', sans-serif;">
 
-Hoffman's First Ride
+Hofmann's First Ride
 
 </div>
 
@@ -23,7 +23,7 @@ knitr::include_graphics("images/hoffman.png")
 
 ```
 <div style="text-align: center; font-size: 0.7em; color: #666; margin-top: 0.5em; margin-bottom: 1em;"> 
-   IDEA AND TECHNICAL IMPLEMENTATION: THOMAS MOLL | FILM: FABIAN MÜLLER & RAMONDS JERMAKS | 
+   IDEA AND TECHNICAL IMPLEMENTATION: THOMAS MOLL | FILM: FABIAN MÜLLER & RAIMONDS JERMAKS | 
 RESPONSIBILITY: EXPOFORUM GMBH | CONSTRUCTION IMPLEMENTATION: HISTORICAL MUSEUM BERN
 </div>
 
@@ -32,7 +32,7 @@ RESPONSIBILITY: EXPOFORUM GMBH | CONSTRUCTION IMPLEMENTATION: HISTORICAL MUSEUM 
 
 <div style="text-align: center;font-size: .9em;">
 
-Partnering with Raimonds Jermaks (<a href="https://www.symmetric-vision.xyz/">Symmetric-Vision</a>), we created an interactive video installation that brings to life Albert Hoffmann's first LSD trip, an event that occurred quite by accident in his laboratory in Basel. The installation invites participants to mount a bicycle, the pedalling of which triggers a captivating video, in which the visual effects of LSD gradually increase over time. The video is based on the path that Albert Hoffman took on his historic bicycle ride home, a journey during which he became the first human to ever experience the profound effects of LSD.  <br><br>
+Partnering with Raimonds Jermaks (<a href="https://www.symmetric-vision.xyz/">Symmetric-Vision</a>), we created an interactive video installation based on Albert Hofmann's first LSD experience, which occurred accidentally in his laboratory in Basel. Visitors mount a bicycle and begin pedaling, which triggers a video in which the visual effects gradually intensify. The video follows the route Hofmann took on his historic bicycle ride home. <br><br>
 
 </div>
 <!-- <br style="line-height:10%;" /> -->
@@ -63,7 +63,7 @@ Here's the full video ...
 
 <div style="text-align: center; font-size: .9em;">
 <br>
-<strong>Disclaimer:</strong> There is much more to psychedelic experiences than just funky visuals. We do not claim that this visualization captures the nature of such. 
+<strong>Disclaimer:</strong> Psychedelic experiences involve far more than visual effects. This visualization is an artistic interpretation and does not claim to capture their full nature.
 </div>
 
 

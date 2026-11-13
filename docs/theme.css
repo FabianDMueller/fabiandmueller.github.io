@@ -79,9 +79,25 @@ d-appendix {
   --bkgd-color:       #0F2E3D;
 }
 
+/* Keep the small profile link visible beside the site title. */
+.distill-site-header .logo img {
+  display: inline-block;
+}
+
+@media screen and (max-width: 768px) {
+  .distill-site-header a.logo {
+    display: inline-block;
+  }
+}
+
 /*-- Additional custom styles --*/
 /* Add any additional CSS rules below   
 */
+
+/* Keep page openings clear of the persistent navigation bar. */
+d-article {
+  padding-top: 1.75rem;
+}
 
 
 

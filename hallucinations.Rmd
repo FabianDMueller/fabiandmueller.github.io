@@ -1,5 +1,5 @@
 ---
-title: "Hallucinations"
+title: "Hallucinations Explained"
 ---
 
 
@@ -11,7 +11,7 @@ How does our brain shape what we see?
 </div>
 
 <div style="text-align: center;font-size: 1em;">
-In this video, we explains how scientists think hallucinations occur in the brain by introducing the <a href="https://pubmed.ncbi.nlm.nih.gov/38424472/">Predictive Processing framework</a>. 
+In this video, we explain how scientists think hallucinations occur in the brain by introducing the <a href="https://pubmed.ncbi.nlm.nih.gov/38424472/">predictive processing framework</a>.
 <br>
 <br>
 
@@ -46,7 +46,7 @@ In this video, we explains how scientists think hallucinations occur in the brai
 <div style="text-align: justify; font-size: 1em;">
 <br>
   <br>
-Learn more about our <a href="https://fabiandmueller.github.io/psychosis.html" target="_blank" style="text-decoration: none; color: #1a73e8;">ongoing study</a>, where we use VR to induce hallucination-like phenomena to disentangle the perceptual decision-making factors that contribute to the emergence of visual disturbances.
+Learn more about our <a href="psychosis.html" style="text-decoration: none; color: #1a73e8;">related research on altered perception in VR</a>, where we use hallucination-like phenomena to investigate the perceptual decision-making factors that contribute to visual disturbances.
 
   <br>
   <br>

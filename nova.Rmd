@@ -1,0 +1,161 @@
+---
+title: "n0va.Silo / Nova.LightLab"
+---
+
+<div class="nova-hero">
+<div class="nova-hero-copy">
+<div class="nova-hero-kicker">Nova.LightLab</div>
+<div class="nova-hero-title">n0va.Silo</div>
+</div>
+</div>
+
+<div style="text-align: center; padding-top: 2em; font-size: 1.25em; font-family: 'Cardo', serif;">
+A space for light, sound, audiovisual art, and shared experimentation
+</div>
+
+<div style="text-align: justify; padding-top: 1.5em; font-size: 1em; line-height: 1.7;">
+I am part of <strong>Nova.LightLab</strong>, a nonprofit association based in Basel. We operate and curate the LightLab at <a href="https://nova-silo.ch/" target="_blank">n0va.Silo</a>, an art space in a former industrial silo on the Franck Areal.
+
+The association promotes the development and presentation of light, audiovisual, and immersive art. It creates a platform for artistic collaboration, knowledge exchange, research, and public participation. Our program brings together installations, performances, and experiments concerned with light, sound, space, and perception.
+</div>
+
+<hr style="width:60%;">
+
+<div style="text-align: left; padding-top: 0em; font-size: 1.2em; font-family: 'Alata', sans-serif;">
+LightLab at n0va.Silo
+</div>
+
+<div style="text-align: justify; font-size: 1em; line-height: 1.7;">
+The industrial architecture of Silo 5 provides a distinctive setting for immersive and spatial work. Nova.LightLab hosts several events each year and opens the space to artistic projects, workshops, exhibitions, and experimental formats. The aim is not only to show finished works, but also to support exchange between artists, researchers, technical practitioners, and audiences.
+</div>
+
+<div style="text-align: center; margin: 2em 0;">
+<a href="https://nova-silo.ch/" target="_blank" style="display: inline-block; padding: 0.7em 1.2em; color: white; background: #0F2E3D; text-decoration: none; border-radius: 3px;">Visit n0va.Silo</a>
+</div>
+
+<hr style="width:60%;">
+
+<div style="text-align: left; padding-top: 0em; font-size: 1.2em; font-family: 'Alata', sans-serif;">
+Basel Art Week
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5em; margin-top: 1.5em;">
+
+<div style="padding: 1.4em; border: 1px solid rgba(15, 46, 61, 0.18); border-top: 4px solid #0F2E3D; background: rgba(15, 46, 61, 0.035);">
+<div style="font-size: 0.8em; color: #666; text-transform: uppercase; letter-spacing: 0.08em;">16-21 June 2025</div>
+<div style="padding-top: 0.4em; font-size: 1.3em; font-family: 'Alata', sans-serif;">Opening Exhibition</div>
+<div style="padding-top: 0.8em; line-height: 1.65;">For the opening of n0va.Silo during Basel Art Week, we presented a group exhibition spanning light, sound, audiovisual media, installation, and material-based practices. I contributed as both an exhibiting artist and co-curator, alongside Damian Breitenstein, David Gilly, and Mathias Stich.</div>
+</div>
+
+<div style="padding: 1.4em; border: 1px solid rgba(15, 46, 61, 0.18); border-top: 4px solid #0F2E3D; background: rgba(15, 46, 61, 0.035);">
+<div style="font-size: 0.8em; color: #666; text-transform: uppercase; letter-spacing: 0.08em;">15-20 June 2026</div>
+<div style="padding-top: 0.4em; font-size: 1.3em; font-family: 'Alata', sans-serif;">Mirrors</div>
+<div style="padding-top: 0.8em; line-height: 1.65;">For the second edition during Basel Art Week, <em>Mirrors</em> brought together local artists working with installations, kinetic works, light art, performance, live music, and audiovisual experiences. I participated as one of the exhibiting artists within the wider <em>OMG, Franck!</em> program.</div>
+</div>
+
+</div>
+
+<div style="margin-top: 2.4em;">
+<div style="font-size: 1.15em; font-family: 'Alata', sans-serif;">Opening Exhibition 2025 — Impressions</div>
+
+<div class="nova-gallery" style="gap: 0.8em; margin-top: 0.8em;">
+<div class="nova-gallery-item">
+<a href="images/nova_2025_installation.webp" target="_blank" aria-label="Open a larger view of an installation at the 2025 exhibition">
+<img src="images/nova_2025_installation.webp" alt="Visitors viewing an illuminated installation at n0va.Silo" style="display: block; width: 100%; height: 260px; object-fit: cover; border-radius: 3px;">
+</a>
+</div>
+<div class="nova-gallery-item">
+<a href="images/nova_2025_transit_gate.webp" target="_blank" aria-label="Open a larger view of the Transit Gate installation">
+<img src="images/nova_2025_transit_gate.webp" alt="The colorfully illuminated Transit Gate entrance installation" style="display: block; width: 100%; height: 260px; object-fit: cover; border-radius: 3px;">
+</a>
+</div>
+<div class="nova-gallery-item">
+<a href="images/nova_2025_objects.webp" target="_blank" aria-label="Open a larger view of an artwork at the 2025 exhibition">
+<img src="images/nova_2025_objects.webp" alt="A visitor looking at illuminated sculptural objects" style="display: block; width: 100%; height: 260px; object-fit: cover; border-radius: 3px;">
+</a>
+</div>
+</div>
+
+<div style="padding-top: 0.7em; font-size: 0.78em; color: #777; text-align: right;">
+Images from the 2025 opening exhibition via <a href="https://mathiasstich.ch/n0va-silo/" target="_blank">Mathias Stich's project documentation</a>.
+</div>
+</div>
+
+<div style="text-align: center; padding-top: 1.5em; font-size: 0.9em;">
+<a href="https://omg-franck.ch/" target="_blank">Explore OMG, Franck!</a>
+</div>
+
+<hr style="width:60%;">
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+```{css}
+d-title {
+    display: none;
+  }
+
+.nova-hero {
+    display: flex;
+    align-items: flex-end;
+    box-sizing: border-box;
+    min-height: 420px;
+    margin-top: 2em;
+    padding: 3.2em;
+    color: white;
+    background-image:
+      linear-gradient(90deg, rgba(5, 12, 18, 0.82) 0%, rgba(5, 12, 18, 0.48) 55%, rgba(5, 12, 18, 0.2) 100%),
+      url("images/nova_2025_opening.webp");
+    background-position: center 45%;
+    background-size: cover;
+    border-radius: 2px;
+  }
+
+.nova-hero-copy {
+    max-width: 30em;
+  }
+
+.nova-hero-kicker {
+    margin-bottom: 0.55em;
+    font-family: 'Alata', sans-serif;
+    font-size: 0.82em;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+
+.nova-hero-title {
+    font-family: 'Alata', sans-serif;
+    font-size: 3.2em;
+    line-height: 1;
+    letter-spacing: 0.015em;
+  }
+
+.nova-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+.nova-gallery > p,
+.nova-gallery-item > p {
+    width: auto;
+    min-width: 0;
+    margin: 0;
+  }
+
+@media (max-width: 700px) {
+  .nova-hero {
+      min-height: 330px;
+      padding: 2em;
+      background-position: center;
+    }
+
+  .nova-hero-title {
+      font-size: 2.4em;
+    }
+
+  .nova-gallery {
+      grid-template-columns: 1fr;
+    }
+  }
+```

@@ -13,7 +13,7 @@ knitr::include_graphics("images/soundpics/noedark.png")
 ```
 
 <div style="text-align: justify;font-size: .9em;">
-With <a href="https://soundcloud.com/noe-w">Noe Weigl</a>, who introduced me to and taught me a lot about electronic music production, we checked out how we could perform semi-life electronic music using analog drum machines (Analog Rytm), analog (Novation Peak, Sub 37) and virtual (mostly Diva & friends) Synthesizers, and Ableton Live. 
+With <a href="https://soundcloud.com/noe-w">Noe Weigl</a>, who introduced me to electronic music production, I explored how to perform semi-live electronic music using analog drum machines (Analog Rytm), analog synthesizers (Novation Peak and Sub 37), virtual synthesizers, and Ableton Live.
 <br>
 </div>
 

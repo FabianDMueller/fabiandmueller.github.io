@@ -21,7 +21,7 @@
 <style type="text/css">code{white-space: pre;}</style>
 <style type="text/css" data-origin="pandoc">
 pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span { line-height: 1.25; }
 pre > code.sourceCode > span:empty { height: 1.2em; }
 .sourceCode { overflow: visible; }
 code.sourceCode > span { color: inherit; text-decoration: inherit; }
@@ -32,7 +32,7 @@ div.sourceCode { overflow: auto; }
 }
 @media print {
 pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
 }
 pre.numberSource code
   { counter-reset: source-line 0; }
@@ -88,26 +88,26 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 
 
   <!--radix_placeholder_meta_tags-->
-  <title>Fabian D. Mueller: Hallucinations</title>
+  <title>Fabian D. Mueller: Psychological Reality</title>
 
 
 
 
   <!--  https://developers.facebook.com/docs/sharing/webmasters#markup -->
-  <meta property="og:title" content="Fabian D. Mueller: Hallucinations"/>
+  <meta property="og:title" content="Fabian D. Mueller: Psychological Reality"/>
   <meta property="og:type" content="article"/>
   <meta property="og:locale" content="en_US"/>
   <meta property="og:site_name" content="Fabian D. Mueller"/>
 
   <!--  https://dev.twitter.com/cards/types/summary -->
   <meta property="twitter:card" content="summary"/>
-  <meta property="twitter:title" content="Fabian D. Mueller: Hallucinations"/>
+  <meta property="twitter:title" content="Fabian D. Mueller: Psychological Reality"/>
 
   <!--/radix_placeholder_meta_tags-->
   <!--radix_placeholder_rmarkdown_metadata-->
 
   <script type="text/json" id="radix-rmarkdown-metadata">
-  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title"]}},"value":[{"type":"character","attributes":{},"value":["Hallucinations"]}]}
+  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title"]}},"value":[{"type":"character","attributes":{},"value":["Psychological Reality"]}]}
   </script>
   <!--/radix_placeholder_rmarkdown_metadata-->
   <!--radix_placeholder_navigation_in_header-->
@@ -2254,9 +2254,25 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     --bkgd-color:       #0F2E3D;
   }
 
+  /* Keep the small profile link visible beside the site title. */
+  .distill-site-header .logo img {
+    display: inline-block;
+  }
+
+  @media screen and (max-width: 768px) {
+    .distill-site-header a.logo {
+      display: inline-block;
+    }
+  }
+
   /*-- Additional custom styles --*/
   /* Add any additional CSS rules below   
   */
+
+  /* Keep page openings clear of the persistent navigation bar. */
+  d-article {
+    padding-top: 1.75rem;
+  }
 
 
 
@@ -2442,7 +2458,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <!--radix_placeholder_front_matter-->
 
 <script id="distill-front-matter" type="text/json">
-{"title":"Hallucinations","authors":[]}
+{"title":"Psychological Reality","authors":[]}
 </script>
 
 <!--/radix_placeholder_front_matter-->
@@ -2450,7 +2466,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <header class="header header--fixed" role="banner">
 <nav class="distill-site-nav distill-site-header">
 <div class="nav-left">
-<a class="logo" href="contact.html">
+<a class="logo" href="https://www.youtube.com/watch?v=NUYvbT6vTPs&amp;t=14s">
 <img src="me2.png" alt="Logo"/>
 </a>
 <a href="index.html" class="title">Fabian D. Mueller</a>
@@ -2463,12 +2479,12 @@ Science
 <span class="down-arrow">&#x25BE;</span>
 </button>
 <div class="nav-dropdown-content">
-<a href="hallucinations.html">Hallucinations Explained</a>
-<a href="psychosis.html">Perception in Psychosis</a>
+<a href="psychosis.html">Visual Distortions in Psychosis</a>
 <a href="fearless.html">Fearless Speech</a>
+<a href="speechcoach.html">VR Speech Coaching</a>
+<a href="BioFB.html">Slow-Paced Breathing in VR</a>
+<a href="MRI.html">VR Training for MRI Anxiety</a>
 <a href="scismile.html">SciSmile</a>
-<a href="BioFB.html">Guided Breathing</a>
-<a href="MRI.html">Fearless MRI</a>
 </div>
 </div>
 <div class="nav-dropdown">
@@ -2478,15 +2494,28 @@ Arts
 <span class="down-arrow">&#x25BE;</span>
 </button>
 <div class="nav-dropdown-content">
-<a href="hoffman.html">Hoffmans's Ride</a>
+<a href="nova.html">n0va.Silo / LightLab</a>
+<a href="hoffman.html">Hofmann's First Ride</a>
 <a href="stages.html">Scenic Architecture</a>
 <a href="plexus.html">Sound Figures</a>
 <a href="echtzeit.html">Echtzeit</a>
-<a href="music.html">Brüders et al.</a>
+<a href="music.html">Strollology</a>
 <a href="LiveSet.html">LiveSet</a>
 </div>
 </div>
-<a href="https://github.com/FabianMuellerMCN">
+<div class="nav-dropdown">
+<button class="nav-dropbtn">
+Teaching
+ 
+<span class="down-arrow">&#x25BE;</span>
+</button>
+<div class="nav-dropdown-content">
+<a href="teaching.html">Psychological Reality</a>
+<a href="hallucinations.html">Hallucinations Explained</a>
+</div>
+</div>
+<a href="contact.html">About</a>
+<a href="https://github.com/FabianDMueller">
 <i class="fa fa-github fa-lg" aria-hidden="true"></i>
 </a>
 <a href="https://osf.io/mju4f">
@@ -2501,7 +2530,7 @@ Arts
 <!--/radix_placeholder_site_before_body-->
 
 <div class="d-title">
-<h1>Hallucinations</h1>
+<h1>Psychological Reality</h1>
 
 <!--radix_placeholder_categories-->
 <!--/radix_placeholder_categories-->
@@ -2510,55 +2539,71 @@ Arts
 
 
 <div class="d-article">
-<div style="text-align: center; padding-top: 2em; font-size: 2.2em; font-family: &#39;sans-serif&#39;, sans-serif;">
-<p>How does our brain shape what we see?
-<br><br></p>
+<div style="text-align: center; padding-top: 2em; font-size: 2.2em; font-family: &#39;Alata&#39;, sans-serif;">
+<p>Psychological Reality</p>
 </div>
-<div style="text-align: center;font-size: 1em;">
-<p>In this video, we explains how scientists think hallucinations occur in the brain by introducing the <a href="https://pubmed.ncbi.nlm.nih.gov/38424472/">Predictive Processing framework</a>.
-<br>
-<br></p>
+<div style="text-align: center; padding-top: 0.25em; font-size: 1.15em;">
+<p>Why We See the World the Way We Do</p>
 </div>
-<iframe width="560" height="415" src="https://www.youtube.com/embed/8ctpcP6ExXs?si=XkhUePgBr9rDiDnI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+<hr style="width:60%;">
+<div style="text-align: center; padding-top: 0.5em; font-size: 1.2em; font-family: &#39;Alata&#39;, sans-serif;">
+<p>Course Teaser</p>
+</div>
+<div style="text-align: center; padding-top: 0.5em; font-size: 0.95em; line-height: 1.7;">
+<p>Listen to a short audio introduction to the course.</p>
+</div>
+<audio controls preload="metadata" src="audio/Psychological_realities.mp3" style="display: block; width: 100%; margin-top: 1em;" aria-label="Audio teaser for the Psychological Reality course">
+Your browser does not support the audio player.
+</audio>
+<div style="text-align: center; padding-top: 0.6em; font-size: 0.8em; color: #666;">
+<p>Audio teaser produced by the New Media Center, University of Basel · 4 min</p>
+</div>
+<hr style="width:60%;">
+<div style="text-align: center; padding-top: 1.5em; font-size: 1.35em; font-family: &#39;Cardo&#39;, serif;">
+<p>Does what we perceive reflect the true nature of the external world?</p>
+</div>
+<div style="text-align: justify; padding-top: 1.5em; font-size: 1em; line-height: 1.7;">
+<p>It often seems as though the world simply pours into our minds through our eyes, ears, and other senses. Yet perception is not a direct copy of reality. From the very first moment, the brain transforms incoming sensory signals and actively constructs a model of the world.</p>
+<p>In this course, I guide learners through the question of how we create our realities. We approach it primarily from a psychological perspective while drawing on philosophy, evolutionary biology, cognitive science, and neuroscience. Together, we examine the cognitive and motivational foundations of perception and the evolutionary constraints that shape how we interpret our experiences.</p>
+</div>
+<hr style="width:60%;">
+<div style="text-align: center; padding-top: 2em; font-size: 1.2em; font-family: &#39;Alata&#39;, sans-serif;">
+<p>A Model of Reality</p>
+</div>
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-top: 1em;">
+<iframe src="https://player.vimeo.com/video/1210455360?h=cfd88b420e&amp;app_id=122963" title="A Model of Reality" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;">
 </iframe>
-<div style="text-align: center; font-size: 0.6em; color: #666; margin-top: 0.5em; margin-bottom: 1em;">
-IDEA: FABIAN MUELLER | PRODUCED: NEW MEDIA CENTER
 </div>
-<!-- <div style="text-align: justify;font-size: 1em;"> -->
-<!-- <br> -->
-<!-- According to the Predictive Coding hypothesis of psychosis, hallucinations are thought to arise from aberrant perceptual inference due to imprecise integration of internal predictions and incoming sensory data. However, it remains inconclusive whether perceptual disturbances in psychosis originate from abnormal perceptual sensitivity, heightened sensory expectations, or both. -->
-<!-- <br> -->
-<!-- </div> -->
-<!-- ```{r, echo=FALSE} -->
-<!-- knitr::include_graphics("images/pp.png") -->
-<!-- ``` -->
-<!-- <div style="text-align: center;font-size: .7em; line-height: 1.7; "> -->
-<!-- Adapted from: Sterzer, P., et al., (2018). Biological psychiatry. -->
-<!-- </div> -->
-<!-- <br> -->
-<!-- <br> -->
-<div style="text-align: justify; font-size: 1em;">
-<p><br>
-<br>
-Learn more about our <a href="https://fabiandmueller.github.io/psychosis.html" target="_blank" style="text-decoration: none; color: #1a73e8;">ongoing study</a>, where we use VR to induce hallucination-like phenomena to disentangle the perceptual decision-making factors that contribute to the emergence of visual disturbances.</p>
-<p><br>
-<br></p>
+<div style="text-align: center; padding-top: 0.75em; font-size: 0.8em; color: #666;">
+<p>Course introduction by Fabian Mueller · <a href="https://tales.nmc.unibas.ch/en/psychological-reality-74/dimensions-of-reality-336/a-model-of-reality-1908" target="_blank">View this lesson on TALES</a></p>
 </div>
+<hr style="width:60%;">
+<div style="text-align: left; padding-top: 0em; font-size: 1.2em; font-family: &#39;Alata&#39;, sans-serif;">
+<p>Course Structure</p>
+</div>
+<div style="text-align: justify; font-size: 1em; line-height: 1.7;">
+<h3 id="what-do-we-mean-by-reality">1. What Do We Mean by Reality?</h3>
+<p>We begin with different understandings of reality and the philosophical positions underlying major schools of psychology. This establishes our starting point: <strong>critical realism</strong>—the idea that an objective world exists, but that our access to it is shaped by biology and experience.</p>
+<p><a href="https://tales.nmc.unibas.ch/en/psychological-reality-74/dimensions-of-reality-336/a-model-of-reality-1908" target="_blank">Open Chapter 1</a></p>
+<h3 id="perception-through-the-lens-of-evolution">2. Perception Through the Lens of Evolution</h3>
+<p>We explore how evolutionary pressures have shaped perceptual systems, often prioritizing survival over accuracy. Could perception work more like a user interface than a window onto reality? And how do adaptive biases influence what we believe about the world?</p>
+<p><a href="https://tales.nmc.unibas.ch/en/psychological-reality-74/surviving-in-an-ambiguous-world-337/living-with-uncertainty-1917" target="_blank">Open Chapter 2</a></p>
+<h3 id="from-reflexes-to-human-cognition">3. From Reflexes to Human Cognition</h3>
+<p>We trace key milestones in the evolution of cognition: from basic reflexes and conditioning to insight, social cognition, and uniquely human abilities. Along the way, we consider superstitious behavior in pigeons, problem-solving in apes, and how some mammals represent what others know.</p>
+<p><a href="https://tales.nmc.unibas.ch/en/psychological-reality-74/the-evolution-of-cognition-338/the-bedrock-of-cognition-1923" target="_blank">Open Chapter 3</a></p>
+<h3 id="the-predictive-brain">4. The Predictive Brain</h3>
+<p>Finally, we turn to cognitive neuroscience. What computations might the brain perform when we perceive an object? We examine frameworks that describe the brain not as a passive receiver, but as an active prediction machine.</p>
+<p><a href="https://tales.nmc.unibas.ch/en/psychological-reality-74/towards-a-computational-model-of-reality-339/blueprints-of-the-mind-1935" target="_blank">Open Chapter 4</a></p>
+<h3 id="bringing-the-model-together">5. Bringing the Model Together</h3>
+<p>The final chapter brings the course’s central ideas together and considers their broader implications. How can a more refined understanding of psychological reality deepen our understanding of ourselves and improve how we interact with one another?</p>
+<p><a href="https://tales.nmc.unibas.ch/en/psychological-reality-74/" target="_blank">Open Chapter 5</a></p>
+</div>
+<hr style="width:60%;">
 <div class="layout-chunk" data-layout="l-body">
 <style type="text/css">
 d-title {
-  display: none;
-}
-
-table {
-  border-bottom: none !important;
-}
-
-footer {
-  width: 100%;
-  text-align: center;
-}
-
+    display: none;
+  }
 </style>
 </div>
 <div class="sourceCode" id="cb1"><pre class="sourceCode r distill-force-highlighting-css"><code class="sourceCode r"></code></pre></div>
@@ -2577,8 +2622,7 @@ footer {
 <!--/radix_placeholder_appendices-->
 <!--radix_placeholder_navigation_after_body-->
 <div class="distill-site-nav distill-site-footer">
-<p>© Copyright 2024 Fabian D. Mueller. Hosted by GitHub Pages. Last
-updated: May 13, 2024.</p>
+<p>© Copyright 2026 Fabian D. Mueller. Hosted by GitHub Pages.</p>
 </div>
 <!--/radix_placeholder_navigation_after_body-->
 
