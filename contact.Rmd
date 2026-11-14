@@ -32,6 +32,18 @@ site: distill::distill_website
 </div>
 </div>
 
+<div class="venture-panel">
+<div class="venture-content">
+<div class="venture-meta">University of Basel spin-off · incorporation planned for Q4 2026</div>
+<div class="venture-title">From research to application</div>
+<div class="venture-copy">I am a co-founder of IQUEVION. Developing effective treatment and well-being interventions is one challenge; making them accessible beyond the research setting is another. With IQUEVION, we aim to bridge this gap by dedicating time and resources to translating research into tools that people can use.</div>
+<div class="venture-link">IQUEVION website · coming soon</div>
+</div>
+<img class="venture-logo" src="images/iquevion-logo.png" alt="IQUEVION logo">
+</div>
+
+<!-- Add the IQUEVION website URL once it is live. -->
+
 <hr style="width:60%;">
 
 <div class="section-heading">Dissertation</div>
@@ -166,6 +178,54 @@ d-title {
   font-size: 1.35em;
 }
 
+.venture-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 118px;
+  align-items: center;
+  gap: 1.8em;
+  margin: 0 0 2.8em;
+  padding: 1.5em 1.7em;
+  border-left: 4px solid #0f2e3d;
+  background: rgba(15, 46, 61, 0.04);
+}
+
+.venture-logo {
+  display: block;
+  width: 118px;
+  height: 118px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.venture-meta {
+  color: #68737a;
+  font-size: 0.74em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.venture-title {
+  padding-top: 0.35em;
+  font-family: 'Alata', sans-serif;
+  font-size: 1.2em;
+  color: #202a30;
+}
+
+.venture-copy {
+  max-width: 760px;
+  padding-top: 0.7em;
+  color: #39454b;
+  font-size: 0.95em;
+  line-height: 1.65;
+}
+
+.venture-link {
+  padding-top: 0.85em;
+  color: #68737a;
+  font-size: 0.82em;
+  font-style: italic;
+}
+
 .section-heading {
   padding-top: 0.3em;
   font-family: 'Alata', sans-serif;
@@ -246,6 +306,18 @@ d-title {
   .cv-panel {
     align-items: flex-start;
     flex-direction: column;
+  }
+
+  .venture-panel {
+    grid-template-columns: minmax(0, 1fr) 84px;
+    gap: 1em;
+    padding: 1.3em;
+  }
+
+  .venture-logo {
+    width: 84px;
+    height: 84px;
+    border-radius: 13px;
   }
 }
 ```

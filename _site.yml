@@ -9,7 +9,7 @@ exclude:
 navbar:
   logo:
     image: me2.png
-    href: "https://www.youtube.com/watch?v=NUYvbT6vTPs&t=14s"
+    href: easteregg.html
   left:
   right:
     - text: "Science"
