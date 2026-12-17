@@ -44,9 +44,9 @@ Visual Distortions in Psychosis
       Although the experience of looking at the Mona Lisa is an obvious illustration, consider how changes in perception can influence your feelings and thoughts about the world. <br>But beyond fostering empathy for those affected, one key question we care about is whether we can identify individuals at risk for psychosis before the onset of full-blown symptoms. To address this question, we investigate the prevalence and mechanisms of perceptual distortions in psychosis.
     </td>
     <td style="width: 50%; text-align: center;">
-      <video width="100%" controls autoplay muted>
-        <source src="videos/Mona_trimmed.mp4" type="video/mp4">
-      </video>  <br>
+      <video autoplay muted loop playsinline style="width: 100%; max-width: 280px; height: auto;">
+        <source src="videos/mona.mp4" type="video/mp4">
+      </video>
     </td>
   </tr>
 </table>

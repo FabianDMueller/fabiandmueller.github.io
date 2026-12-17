@@ -2,7 +2,7 @@ name: "Fabian D Mueller"
 title: "Fabian D. Mueller"
 theme: theme.css
 description: |
-  Website
+  Fabian Mueller is a cognitive neuroscientist at the University of Basel. From January 2027 he also joins the Max Planck Institute for the Study of Crime, Security and Law.
 output_dir: "docs"
 exclude:
   - iquevion.Rmd

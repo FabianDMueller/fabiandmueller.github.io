@@ -1,5 +1,6 @@
 ---
-title: "Hello."
+title: "University of Basel and Max Planck"
+description: "Fabian Mueller is a cognitive neuroscientist at the University of Basel. From January 2027 he also joins the Max Planck Institute for the Study of Crime, Security and Law."
 site: distill::distill_website
 ---
 
@@ -7,10 +8,9 @@ site: distill::distill_website
 </div>
 
 <div style="text-align: center; padding-top: 4em;">
-```{r, echo=FALSE, out.width = "55%"}
+```{r, echo=FALSE, out.width = "55%", fig.alt="Portrait of Fabian D. Mueller"}
 knitr::include_graphics("images/index/me3_round_bw.png")
 ```
-
 
 <div style="text-align: center; padding-top: 2em;">
 <br>

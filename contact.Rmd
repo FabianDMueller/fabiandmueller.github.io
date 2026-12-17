@@ -1,5 +1,6 @@
 ---
 title: "About"
+description: "About Fabian Mueller, cognitive neuroscientist at the University of Basel and, from January 2027, the Max Planck Institute for the Study of Crime, Security and Law."
 site: distill::distill_website
 ---
 

@@ -22,7 +22,7 @@ Sound Figures
 </div>
 
 <div style="text-align: center;">
-  <iframe width="100%" height="480" src="https://www.youtube.com/embed/HsPbmyWOio4?si=byrp3Anxf9gi9HWj&amp;start=127" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe width="100%" height="480" src="https://www.youtube.com/embed/HsPbmyWOio4?start=127&amp;autoplay=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 
