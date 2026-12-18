@@ -2553,9 +2553,9 @@ d-title {
 }
 
 .egg-page {
-  max-width: 840px;
-  margin: 4.5em auto 3em;
-  text-align: center;
+  width: min(840px, calc(100vw - 3rem));
+  margin: 3em auto;
+  justify-self: center;
 }
 
 .egg-kicker {
@@ -2576,8 +2576,7 @@ d-title {
 .egg-video {
   position: relative;
   width: 100%;
-  margin-top: 2em;
-  padding-top: 56.25%;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   background: #0f2e3d;
   box-shadow: 0 12px 28px rgba(15, 46, 61, 0.16);
