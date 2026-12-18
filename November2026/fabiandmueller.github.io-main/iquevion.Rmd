@@ -1,0 +1,80 @@
+---
+title: "Iquevion"
+---
+
+<div style="text-align:center; padding-top:2em; font-family:'Alata', sans-serif; font-size:2.2em;">
+Iquevion
+</div>
+
+<div style="text-align:center; font-size:1.1em; margin-bottom:1.5em;">
+A University of Basel spin-off
+</div>
+
+<div style="text-align:justify; line-height:1.7;">
+Iquevion is a startup founded in December 2027 by Fabian Mueller, Nan Wang, and Dominique de Quervain. We develop digital applications and technology-supported training for learning, communication, and mental health, using virtual reality, smartphones, and artificial intelligence.
+</div>
+
+<div style="text-align:center; margin:2em 0; font-family:'Alata', sans-serif; font-size:1.05em;">
+The Iquevion website will be available soon.
+</div>
+
+<hr style="width:60%;">
+
+<div style="font-family:'Alata', sans-serif; font-size:1.2em;">
+Founding team
+</div>
+
+<div class="iquevion-team">
+<div class="iquevion-person">
+<img src="images/iquevion_fabian.jpg" alt="Fabian Mueller">
+<div class="iquevion-name">Fabian Mueller</div>
+<div class="iquevion-role">Co-founder and CEO</div>
+</div>
+<div class="iquevion-person">
+<img src="images/iquevion_nan.jpg" alt="Nan Wang">
+<div class="iquevion-name">Nan Wang</div>
+<div class="iquevion-role">Co-founder and CTO</div>
+</div>
+<div class="iquevion-person">
+<img src="images/iquevion_dominique.jpg" alt="Dominique de Quervain">
+<div class="iquevion-name">Dominique de Quervain</div>
+<div class="iquevion-role">Co-founder and scientific advisor</div>
+</div>
+</div>
+
+<style>
+d-title {
+  display: none;
+}
+
+.iquevion-team {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5em;
+  margin-top: 1.5em;
+  text-align: center;
+}
+
+.iquevion-person img {
+  width: 145px;
+  height: 145px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.iquevion-name {
+  margin-top: 0.65em;
+  font-family: Alata, sans-serif;
+}
+
+.iquevion-role {
+  color: #68737a;
+  font-size: 0.85em;
+}
+
+@media (max-width: 650px) {
+  .iquevion-team {
+    grid-template-columns: 1fr;
+  }
+}
+</style>

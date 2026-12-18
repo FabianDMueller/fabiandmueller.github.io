@@ -1,0 +1,65 @@
+---
+title: "Psychological Reality"
+---
+
+<div style="text-align: center; padding-top: 2em; font-size: 2.2em; font-family: 'Alata', sans-serif;">
+Psychological Reality
+</div>
+
+<div style="text-align: center; padding-top: 0.25em; font-size: 1.15em;">
+Why We See the World the Way We Do
+</div>
+
+<hr style="width:60%;">
+
+<div style="text-align: center; padding-top: 1.5em; font-size: 1.35em; font-family: 'Cardo', serif;">
+Does what we perceive reflect the true nature of the external world?
+</div>
+
+<div style="text-align: justify; padding-top: 1.5em; font-size: 1em; line-height: 1.7;">
+It often seems as though the world simply pours into our minds through our eyes, ears, and other senses. Yet perception is not a direct copy of reality. From the very first moment, the brain transforms incoming sensory signals and actively constructs a model of the world.
+
+In this course, I guide learners through the question of how we create our realities. We approach it primarily from a psychological perspective while drawing on philosophy, evolutionary biology, cognitive science, and neuroscience. Together, we examine the cognitive and motivational foundations of perception and the evolutionary constraints that shape how we interpret our experiences.
+</div>
+
+<hr style="width:60%;">
+
+<div style="text-align: left; padding-top: 0em; font-size: 1.2em; font-family: 'Alata', sans-serif;">
+Course Structure
+</div>
+
+<div style="text-align: justify; font-size: 1em; line-height: 1.7;">
+
+### 1. What Do We Mean by Reality?
+
+We begin with different understandings of reality and the philosophical positions underlying major schools of psychology. This establishes our starting point: **critical realism**—the idea that an objective world exists, but that our access to it is shaped by biology and experience.
+
+### 2. Perception Through the Lens of Evolution
+
+We explore how evolutionary pressures have shaped perceptual systems, often prioritizing survival over accuracy. Could perception work more like a user interface than a window onto reality? And how do adaptive biases influence what we believe about the world?
+
+### 3. From Reflexes to Human Cognition
+
+We trace key milestones in the evolution of cognition: from basic reflexes and conditioning to insight, social cognition, and uniquely human abilities. Along the way, we consider superstitious behavior in pigeons, problem-solving in apes, and how some mammals represent what others know.
+
+### 4. The Predictive Brain
+
+Finally, we turn to cognitive neuroscience. What computations might the brain perform when we perceive an object? We examine frameworks that describe the brain not as a passive receiver, but as an active prediction machine.
+
+</div>
+
+<hr style="width:60%;">
+
+<div style="text-align: center; padding-top: 0.5em; font-size: 1.05em; line-height: 1.7;">
+The course concludes by looking ahead: how might a more refined understanding of human reality deepen our understanding of ourselves—and improve how we interact with one another?
+</div>
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+```{css}
+d-title {
+    display: none;
+  }
+```

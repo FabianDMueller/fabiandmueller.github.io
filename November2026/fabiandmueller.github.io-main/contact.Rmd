@@ -1,0 +1,323 @@
+---
+title: "About"
+site: distill::distill_website
+---
+
+<div class="about-header">
+<div class="about-name">Fabian D. Mueller</div>
+<div class="about-kicker">Psychologist · Cognitive neuroscientist</div>
+<div class="about-next">I am currently a postdoctoral researcher in the Division of Cognitive Neuroscience at the University of Basel, where I also completed my PhD. In January 2027, I will begin an additional postdoctoral position at the <a href="https://csl.mpg.de/en/" target="_blank">Max Planck Institute for the Study of Crime, Security and Law</a> in Freiburg, Germany, while continuing my work with the Basel group.</div>
+</div>
+
+<div class="profile-grid">
+<div class="profile-item">
+<a class="profile-card" href="mailto:fabi.mueller@unibas.ch">
+<i class="fas fa-envelope"></i><span>Email</span>
+</a>
+</div>
+<div class="profile-item">
+<a class="profile-card" href="https://scholar.google.com/citations?user=uvFIXckAAAAJ" target="_blank">
+<i class="ai ai-google-scholar"></i><span>Google Scholar</span>
+</a>
+</div>
+<div class="profile-item">
+<a class="profile-card" href="https://orcid.org/0000-0002-0105-7004" target="_blank">
+<i class="ai ai-orcid"></i><span>ORCID</span>
+</a>
+</div>
+<div class="profile-item">
+<a class="profile-card" href="https://www.researchgate.net/profile/Fabian-Mueller-16" target="_blank">
+<i class="ai ai-researchgate"></i><span>ResearchGate</span>
+</a>
+</div>
+</div>
+
+<div class="venture-panel">
+<div class="venture-content">
+<div class="venture-meta">University of Basel spin-off · incorporation planned for Q4 2026</div>
+<div class="venture-title">From research to application</div>
+<div class="venture-copy">I am a co-founder of IQUEVION. Developing effective treatment and well-being interventions is one challenge; making them accessible beyond the research setting is another. With IQUEVION, we aim to bridge this gap by dedicating time and resources to translating research into tools that people can use.</div>
+<div class="venture-link">IQUEVION website · coming soon</div>
+</div>
+<img class="venture-logo" src="images/iquevion-logo.png" alt="IQUEVION logo">
+</div>
+
+<!-- Add the IQUEVION website URL once it is live. -->
+
+<hr style="width:60%;">
+
+<div class="section-heading">Dissertation</div>
+
+<div class="publication-list">
+<div class="publication-item">
+<div class="publication-year">2026 · Doctoral dissertation</div>
+<div class="publication-title"><a href="pdf/Dissertation_Fabian_Mueller_2026.pdf" target="_blank">Visual Distortions in Psychosis</a></div>
+<div class="publication-authors"><strong>Fabian David Mueller</strong> · University of Basel, Faculty of Psychology · <em>summa cum laude</em></div>
+</div>
+</div>
+
+<hr style="width:60%;">
+
+<div class="section-heading">Selected publications &amp; preprints</div>
+
+<div class="publication-list">
+
+<div class="publication-item">
+<div class="publication-year">2026 · Preprint</div>
+<div class="publication-title"><a href="https://doi.org/10.31234/osf.io/pfy6u_v2" target="_blank">The Perception of Visual Distortions in Virtual Reality and Their Association with Psychosis-Relevant Traits</a></div>
+<div class="publication-authors"><strong>Mueller, F. D.</strong>, Palmer, W. C., Sterzer, P., Wang, N., Franzen, L., Silverstein, S., Powers, A., Papassotiropoulos, A., Cannon, T. D., &amp; de Quervain, D.</div>
+</div>
+
+<div class="publication-item">
+<div class="publication-year">2026 · Preprint</div>
+<div class="publication-title"><a href="https://doi.org/10.31234/osf.io/xcru6_v1" target="_blank">Systematic Review and Meta-analysis of Psychosis-like Visual Perceptual Disturbances and Visual Distortions in Real and Virtual Environments</a></div>
+<div class="publication-authors">Chromik, C. A., <strong>Mueller, F. D.</strong>, Palmer, W. C., et al.</div>
+</div>
+
+<div class="publication-item">
+<div class="publication-year">2025 · Preprint</div>
+<div class="publication-title"><a href="https://doi.org/10.31234/osf.io/gqr5c_v1" target="_blank">Visual Distortion Screener: A Video-based Instrument for Assessing Visual Distortions Commonly Endorsed in Psychosis</a></div>
+<div class="publication-authors">Palmer, W. C., <strong>Mueller, F. D.</strong>, Wang, N., Franzen, L., Silverstein, S., Powers, A., Sterzer, P., de Quervain, D., &amp; Cannon, T. D.</div>
+</div>
+
+<div class="publication-item">
+<div class="publication-year">2023 · Journal article</div>
+<div class="publication-title"><a href="https://doi.org/10.1016/j.jadr.2023.100627" target="_blank">Virtual Reality Gaze Exposure Treatment Reduces State Anxiety During Public Speaking in Individuals with Public Speaking Anxiety: A Randomized Controlled Trial</a></div>
+<div class="publication-authors">Fehlmann, B., <strong>Mueller, F. D.</strong>, Wang, N., Ibach, M. K., Schlitt, T., Bentz, D., Zimmer, A., Papassotiropoulos, A., &amp; de Quervain, D. J. F.</div>
+<div class="publication-venue"><em>Journal of Affective Disorders Reports, 14</em>, 100627.</div>
+</div>
+
+</div>
+
+<div class="all-publications">
+<a href="https://scholar.google.com/citations?user=uvFIXckAAAAJ" target="_blank">View the complete publication record on Google Scholar →</a>
+</div>
+
+<hr style="width:60%;">
+
+<div class="cv-panel">
+<div>
+<div class="section-heading" style="padding-top:0;">Curriculum vitae</div>
+<div class="cv-note">Updated October 2026.</div>
+</div>
+<a class="cv-button" href="pdf/CV_Mueller_2026.pdf" target="_blank"><i class="fas fa-file-pdf"></i> CV · 2026</a>
+</div>
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+```{css}
+d-title {
+  display: none;
+}
+
+.about-header {
+  margin: 4em 0 2.5em;
+  padding: 0 1em 2.3em;
+  text-align: center;
+  border-bottom: 1px solid rgba(15, 46, 61, 0.18);
+}
+
+.about-kicker {
+  padding-top: 0.65em;
+  color: #68737a;
+  font-size: 0.78em;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.about-name {
+  font-family: 'Alata', sans-serif;
+  font-size: 2.6em;
+  color: #202a30;
+}
+
+.about-next {
+  max-width: 650px;
+  margin: 1.6em auto 0;
+  font-family: 'Cardo', serif;
+  font-size: 1.05em;
+  line-height: 1.65;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75em;
+  margin: 2em 0 2.5em;
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  gap: 0.45em;
+  height: 100%;
+  padding: 1em 0.6em;
+  color: #0f2e3d;
+  text-align: center;
+  text-decoration: none;
+  border: 1px solid rgba(15, 46, 61, 0.18);
+  background: rgba(15, 46, 61, 0.035);
+}
+
+.profile-item,
+.profile-item > p {
+  min-width: 0;
+  margin: 0;
+}
+
+.profile-card:hover {
+  color: #0f2e3d;
+  background: rgba(15, 46, 61, 0.09);
+}
+
+.profile-card i {
+  font-size: 1.35em;
+}
+
+.venture-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 118px;
+  align-items: center;
+  gap: 1.8em;
+  margin: 0 0 2.8em;
+  padding: 1.5em 1.7em;
+  border-left: 4px solid #0f2e3d;
+  background: rgba(15, 46, 61, 0.04);
+}
+
+.venture-logo {
+  display: block;
+  width: 118px;
+  height: 118px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.venture-meta {
+  color: #68737a;
+  font-size: 0.74em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.venture-title {
+  padding-top: 0.35em;
+  font-family: 'Alata', sans-serif;
+  font-size: 1.2em;
+  color: #202a30;
+}
+
+.venture-copy {
+  max-width: 760px;
+  padding-top: 0.7em;
+  color: #39454b;
+  font-size: 0.95em;
+  line-height: 1.65;
+}
+
+.venture-link {
+  padding-top: 0.85em;
+  color: #68737a;
+  font-size: 0.82em;
+  font-style: italic;
+}
+
+.section-heading {
+  padding-top: 0.3em;
+  font-family: 'Alata', sans-serif;
+  font-size: 1.25em;
+}
+
+.publication-list {
+  margin-top: 1.3em;
+}
+
+.publication-item {
+  padding: 1.15em 0;
+  border-bottom: 1px solid rgba(15, 46, 61, 0.14);
+}
+
+.publication-year {
+  color: #68737a;
+  font-size: 0.75em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.publication-title {
+  padding-top: 0.3em;
+  font-size: 1.04em;
+  line-height: 1.45;
+}
+
+.publication-authors,
+.publication-venue {
+  padding-top: 0.25em;
+  color: #4d555a;
+  font-size: 0.88em;
+  line-height: 1.5;
+}
+
+.all-publications {
+  margin: 1.4em 0 2.5em;
+  text-align: right;
+}
+
+.cv-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5em;
+  margin-bottom: 2em;
+  padding: 1.4em;
+  border-left: 4px solid #0f2e3d;
+  background: rgba(15, 46, 61, 0.045);
+}
+
+.cv-note {
+  padding-top: 0.45em;
+  color: #566168;
+  font-size: 0.9em;
+}
+
+.cv-button {
+  flex: 0 0 auto;
+  padding: 0.7em 1em;
+  color: white;
+  text-decoration: none;
+  background: #0f2e3d;
+  border-radius: 3px;
+}
+
+.cv-button:hover {
+  color: white;
+  background: #17475e;
+}
+
+@media (max-width: 700px) {
+  .profile-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cv-panel {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .venture-panel {
+    grid-template-columns: minmax(0, 1fr) 84px;
+    gap: 1em;
+    padding: 1.3em;
+  }
+
+  .venture-logo {
+    width: 84px;
+    height: 84px;
+    border-radius: 13px;
+  }
+}
+```

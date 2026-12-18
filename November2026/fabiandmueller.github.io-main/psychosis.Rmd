@@ -1,0 +1,284 @@
+---
+title: "Visual Distortions in Psychosis"
+---
+
+<div style="text-align: center; padding-top: 2em; font-size: 2.2em; font-family: 'Alata', sans-serif;">
+Visual Distortions in Psychosis
+</div>
+
+<div style="text-align: center; padding-top: 2.5em; font-size: 1.3em; font-family: 'Cardo', serif;">
+"Prevention of psychosis in the pre-psychotic precursor stages is possible."
+</div>
+<div style="text-align: right; padding-top: 0.5em; font-size: 1em; font-family: 'Cardo', serif;">
+— Gerd Huber, 1987
+</div>
+
+<hr style="width:60%;">
+
+
+
+<!--  <div style="text-align: justify;font-size: 1em;"> -->
+
+<!-- Psychosis is characterized by hallucinations and delusions (fixed false beliefs). However, for most patients, the onset of full-blown psychotic symptoms is preceded by subtler changes in perception, thought and beliefs. Take a closer look at Mona. Do you notice anything unusual? <br> -->
+
+<!-- </div> -->
+
+
+<!-- <div style="text-align: center; padding-top: 2em;"> -->
+<!-- <video width="50%" controls autoplay muted> -->
+<!--   <source src="videos/Mona_trimmed.mp4" type="video/mp4"> </video> -->
+<!-- </div> -->
+
+
+<!--  <div style="text-align: justify;font-size: 1em;"> -->
+<!-- Although the experience of looking at the Mona Lisa is an obvious illustration, consider how changes in perceptioncan influence your feelings and thoughts about the world. But beyond fostering empathy for those affected, one core question we ask is, wether we can identify individuals at risk for psychosis before the onset of full-blown symptoms? <br> -->
+<!--  <br> -->
+
+ 
+
+
+<table border="0">
+  <tr>
+    <td style="width: 50%; padding-right: 1em; text-align: justify; vertical-align: top; font-size: 1em;">
+      Psychosis is characterized by hallucinations and delusions (fixed false beliefs). However, for most patients, the onset of full-blown psychotic symptoms is preceded by subtler changes in perception, thought and beliefs. Take a closer look at Mona. Do you notice anything unusual? <br>
+      Although the experience of looking at the Mona Lisa is an obvious illustration, consider how changes in perception can influence your feelings and thoughts about the world. <br>But beyond fostering empathy for those affected, one key question we care about is whether we can identify individuals at risk for psychosis before the onset of full-blown symptoms. To address this question, we investigate the prevalence and mechanisms of perceptual distortions in psychosis.
+    </td>
+    <td style="width: 50%; text-align: center;">
+      <video width="100%" controls autoplay muted>
+        <source src="videos/Mona_trimmed.mp4" type="video/mp4">
+      </video>  <br>
+    </td>
+  </tr>
+</table>
+
+
+
+<!-- <div style="text-align: center; padding-top: 2em; overflow: hidden; display: flex; justify-content: center; align-items: center; height: 300px;"> -->
+<!--   <video width="100%" controls autoplay muted style="object-fit: cover; height: 500px;"> -->
+<!--     <source src="videos/Mona_trimmed.mp4" type="video/mp4"> -->
+<!--   </video> -->
+<!-- </div> -->
+
+
+<!-- <div style="text-align: left; padding-top: 0em; font-size: 1.2em; font-family: 'Alata', sans-serif;"> -->
+<!-- <br><br> Visual Distortions in Psychosis -->
+<!-- </div> -->
+
+
+
+<div style="text-align: center; padding-top: 4em; font-size: 1.5em; font-family: 'Cardo', serif;"> 
+<!-- <div style="text-align: center; padding-top: 0em; font-size: 1.2em; font-family: 'Alata', sans-serif;"> -->
+Simulating Psychosis-Like Visual Distortions in VR
+</div>
+
+
+ ```{r, echo=FALSE, out.width = "100%"}
+ knitr::include_graphics("images/distortions2.png")
+ 
+ ```
+ 
+<div style="text-align: justify; font-size: 1.1em;">
+
+<br> Visual distortions in individuals at high risk for psychosis are associated with a poor prognosis, including conversion to full-blown psychosis. We have collaborated with <a href="https://www.symmetric-vision.xyz/">Symmetric Vision</a>, a visual artist, to simulate some of the most commonly reported visual distortions in virtual reality (VR). Here we display a set of six visual distortions, comprising alterations in brightness, metachromopsia (color alterations), visual patterns, pseudo-movement, and peripheral shadows. The study was <a href="https://osf.io/jfphv/" target="_blank">preregistered on the Open Science Framework</a>, and the resulting manuscript is available as an <a href="https://doi.org/10.31234/osf.io/pfy6u_v2" target="_blank">OSF preprint</a>.
+
+<br></div>
+
+ 
+<!--  <div style="text-align: justify;font-size: .7em; line-height: 1.7; "> -->
+<!-- Visual distortions simulations, that we generated based on 360° videos recorded in Basel, Switzerland in various settings of daily life (e.g., gym, park, and restaurant) and openly available online materials (<a href="www.eso.org">www.eso.org</a>). These videos were provided to a visual artist, along with descriptions of visual distortions commonly experienced by patients on the psychosis spectrum. Psychotic-like visual distortions were superimposed onto the 360° base materials across different VR scenarios. Here we display a set of six visual distortions, comprising alterations in brightness, metachromopsia (color alterations), visual patterns, pseudo-movement, and peripheral shadows. -->
+<!-- </div> -->
+
+<hr style="width:60%;">
+
+
+
+
+<!-- <div style="text-align: center; padding-top: 4em; font-size: 1.5em; font-family: 'Cardo', serif;"> -->
+<!-- On the clinical side ... -->
+<!-- </div> -->
+
+<div style="text-align: left; padding-top: 0em; font-size: 1.2em; font-family: 'Alata', sans-serif;">
+On the clinical side ...
+</div>
+
+
+<div style="text-align: justify; font-size: 1em;">
+Based on these VR simulations, we have developed a <a href="https://redcap.research.yale.edu/surveys/?s=5778BwMMjiwuGUC6">Visual Distortion Screener</a> to show these simulations both on a computer screen and in VR. The screener is designed to assess experiences of visual distortions in patients on the psychosis spectrum by providing visual illustrations. Unlike earlier measures, our novel semi-structured interview does not rely on verbal descriptions of visual phenomena, which could hinder accurate reporting of experienced symptoms. A detailed description and initial evaluation of the VDS are available as an <a href="https://doi.org/10.31234/osf.io/gqr5c_v1" target="_blank">OSF preprint</a>, and the screen-based materials are available in the <a href="https://osf.io/dguat/" target="_blank">OSF repository</a>.
+<br></div>
+<br>
+
+
+
+```{r, echo=FALSE}
+knitr::include_graphics("images/screener2.png")
+
+```
+
+
+<div style="text-align: justify;font-size: 1em; line-height: 1.7; ">
+After showing the videos, the screener asks the user to briefly describe the visual distortion to confirm that it was correctly recognized. Subsequently, the screener asks, “Have you seen something like this in your everyday life?” If the participant endorses having experienced the distortion, they will be asked a set of questions probing the frequency, duration, intrusiveness, and distress of the distortion within the past month and during the “worst time.”
+
+</div>
+
+<div class="research-output">
+<div class="research-output-meta">Poster · SGPP Annual Congress 2025</div>
+<div class="research-output-title"><a href="pdf/Poster_Visual_Distortion_Screener_SGPP_2025.pdf" target="_blank">Visual Distortion Screener: A Video-based Instrument for Assessing Visual Distortions in Psychosis</a></div>
+<div class="research-output-note">This work received the <a href="https://www.psy-congress.ch/custom/media/SGP25/PSY_Kongress_2025.pdf" target="_blank">Poster Prize</a> at the 2025 Annual Congress of the Swiss Society of Psychiatry and Psychotherapy (SGPP) in Basel.</div>
+<a class="research-output-link" href="pdf/Poster_Visual_Distortion_Screener_SGPP_2025.pdf" target="_blank">Open poster →</a>
+</div>
+
+<hr style="width:60%;">
+
+
+<!-- <div style="text-align: center; padding-top: 4em; font-size: 1.5em; font-family: 'Cardo', serif;"> -->
+<!-- On the mechanistic side ...   -->
+<!-- </div> -->
+
+<div style="text-align: left; padding-top: 0em; font-size: 1.2em; font-family: 'Alata', sans-serif;">
+On the mechanistic side ...
+</div>
+
+
+
+<br>
+<div style="text-align: justify; font-size: 1em;">
+  We are investigating what drives visual disturbances more broadly, including the occurrence of hallucinations. Hallucinations are classically defined as perception-like experiences that occur without an external stimulus. Hallucinations are not limited to psychotic disorders but also occur in the general population, suggesting a continuum from attenuated to more severe forms of hallucinatory experiences. We have developed three novel perceptual decision-making tasks in VR that are aimed at inducing hallucination-like percepts and disentangling the perceptual decision-making factors that contribute to the emergence of visual disturbances. These tasks are:
+</div>
+
+<ul style="text-align: left; font-size: 1em;">
+    <li>Naïve Detection Task, probing participants' spontaneous susceptibility to false perceptions and visual sensitivity when only knowing that there may be visual changes.</li>
+    <li>Two-Interval Forced-Choice (2-IFC) Task, isolating visual sensitivity from cognitive bias using a psychophysical procedure.</li>
+    <li>Perceptual Uncertainty Task, inducing false percepts by varying perceptual uncertainty over time.</li>
+</ul>
+
+<div class="research-output-grid">
+<div class="research-output">
+<div class="research-output-meta">Article · In press</div>
+<div class="research-output-title"><a href="https://doi.org/10.31234/osf.io/pfy6u_v2" target="_blank">The Perception of Visual Distortions in Virtual Reality and Their Association with Psychosis-Relevant Traits</a></div>
+<div class="research-output-note">In press at <a href="https://academic.oup.com/schizophreniabulletin" target="_blank"><em>Schizophrenia Bulletin</em></a>.</div>
+</div>
+
+<div class="research-output">
+<div class="research-output-meta">Poster · SIRS 2026</div>
+<div class="research-output-title"><a href="pdf/Poster_Visual_Distortions_Mechanisms_SIRS_2026.pdf" target="_blank">The Perception of Visual Distortions in Virtual Reality and Their Association with Psychosis-Relevant Traits</a></div>
+<div class="research-output-note">This research received the <a href="https://www.upk.ch/ueber-uns/news/newsmeldung/forschungstag-upk-2025" target="_blank">Best Poster Award at the 2025 UPK Research Day</a>.</div>
+<a class="research-output-link" href="pdf/Poster_Visual_Distortions_Mechanisms_SIRS_2026.pdf" target="_blank">Open poster →</a>
+</div>
+</div>
+
+
+
+<hr style="width:60%;">
+
+
+
+
+
+
+
+```{r, echo=FALSE}
+knitr::include_graphics("images/NS.png")
+
+```
+<div style="text-align: justify;font-size: 1em; line-height: 1.7; ">
+With the Naïve Detection Task, we assess spontaneous false percepts and perceptual sensitivity in detecting an unknown visual distortion in naturalistic VR scenarios. Participants are placed in a VR environment for two minutes and asked to report as soon as they believe something has changed. Importantly, they do not know the task structure. During the first 30 seconds, no changes are introduced, allowing us to capture potential false—or imagined—change detections. A visual distortion is then gradually introduced over 90 seconds to measure the intensity at which it is correctly identified. Throughout the task, we record button presses, verbal reports, and gaze behavior as a measure of visual exploration.
+
+</div>
+
+<hr style="width:60%;">
+
+<div style="text-align: justify;font-size: 1em; line-height: 1.7; ">
+
+A limitation of the Naïve Detection Task is that it cannot fully distinguish perceptual sensitivity from change blindness, memory effects, or response tendencies such as differing decision criteria. To reduce these potential confounds, the next task estimates sensitivity in terms of perceptual thresholds.
+</div>
+
+
+```{r, echo=FALSE}
+knitr::include_graphics("images/2ifc.png")
+
+```
+<div style="text-align: justify;font-size: 1em; line-height: 1.7; ">
+The Two-Interval Forced-Choice (2-IFC) Task is designed to isolate visual sensitivity from cognitive bias using a psychophysical procedure. Participants encounter a distortion in either the first or second half of each trial and then indicate when the change occurred. An adaptive staircase procedure updates the estimated threshold after every response and uses that intensity in the next trial. After approximately 50 trials, the procedure provides a relatively robust estimate of perceptual sensitivity to visual distortions.
+
+</div>
+
+<hr style="width:60%;">
+
+
+```{r, echo=FALSE}
+knitr::include_graphics("images/PUT.png")
+
+```
+<div style="text-align: justify;font-size: 1em; line-height: 1.7; ">
+The Perceptual Uncertainty Task was designed to induce hallucination-like false percepts through perceptual ambiguity in a more natural and continuous VR experience. Over a duration of 10 minutes, participants will be presented with distortions at their threshold, slightly above or below, as well as in distortion-absent trials. The task for the participants is to press a button whenever they believe they perceive a change. Although participants won't be aware of the different trials, we will collect response rates across the different stimulus intensities, as well as in the distortion-absent trials.
+
+```{r, echo=FALSE, fig.align='center'}
+knitr::include_graphics("images/PUT2.png")
+```
+
+We also examine implicitly learned expectations about how frequently distortions occur. Without participants' knowledge, the task uses a block design: the first five minutes contain many clearly visible distortions, whereas the second five minutes contain far fewer detectable distortions. This allows us to test whether exposure to a higher frequency of distortions in the first block influences perception in the second.
+
+</div>
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+```{css}
+d-title {
+    display: none;
+  }
+
+.research-output-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1em;
+  margin: 1.8em 0 0;
+}
+
+.research-output {
+  margin: 1.6em 0;
+  padding: 1.25em 1.35em;
+  border: 1px solid rgba(15, 46, 61, 0.16);
+  border-left: 4px solid #0f2e3d;
+  background: rgba(15, 46, 61, 0.035);
+}
+
+.research-output-grid .research-output {
+  margin: 0;
+}
+
+.research-output-meta {
+  color: #68737a;
+  font-size: 0.72em;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.research-output-title {
+  padding-top: 0.45em;
+  font-family: 'Alata', sans-serif;
+  font-size: 1.02em;
+  line-height: 1.45;
+}
+
+.research-output-note {
+  padding-top: 0.65em;
+  font-size: 0.9em;
+  line-height: 1.55;
+}
+
+.research-output-link {
+  display: inline-block;
+  margin-top: 0.75em;
+  font-family: 'Alata', sans-serif;
+  font-size: 0.82em;
+}
+
+@media (max-width: 700px) {
+  .research-output-grid {
+    grid-template-columns: 1fr;
+  }
+}
+```
+

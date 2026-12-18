@@ -1,0 +1,81 @@
+---
+title: "SciSmile"
+---
+
+<div style="text-align: center; padding-top: 2em; font-size: 2.2em; font-family: 'Alata', sans-serif;">
+SciSmile
+</div>
+
+<div style="text-align: center; padding-top: 0em; font-size: 1em;">
+A smartphone-based smiling intervention for stress and mood
+</div>
+
+```{r, echo=FALSE, out.width = "100%"}
+knitr::include_graphics("images/scismile8.png")
+```
+
+<div style="text-align: justify; font-size: 1em; line-height: 1.7;">
+<a href="https://mcn.unibas.ch/de/publications/mobile-apps/scimem/">SciSmile</a> is a smartphone application designed to support psychological well-being through smiling. The app simulates reciprocal social interaction: it first displays a neutral face, detects when the user smiles, and then responds with a video of the person smiling back. This creates immediate positive social feedback in a short, accessible mobile exercise.
+</div>
+
+<hr style="width:60%;">
+
+<div style="text-align: left; padding-top: 0em; font-size: 1.2em; font-family: 'Alata', sans-serif;">
+Does daily smile training reduce stress and improve mood?
+</div>
+
+<div style="text-align: justify; font-size: 1em; line-height: 1.7;">
+Following an initial anonymous pilot study, we conducted a three-arm randomized controlled trial to test whether the effects were specific to smile training. A total of 62 participants were assigned to SciSmile, the active-control memory app SciMem, or a waitlist condition. Participants in the app groups completed two two-minute sessions each day for four weeks. Perceived stress and mood were assessed before and after the intervention.
+</div>
+
+```{r, echo=FALSE, out.width = "100%"}
+knitr::include_graphics("images/comparison.png")
+```
+
+<div style="text-align: center; font-size: .7em; line-height: 1.7;">
+Example screenshots from the SciSmile and SciMem apps. Left: SciSmile; right: SciMem.
+</div>
+
+<hr style="width:60%;">
+
+<div style="text-align: left; padding-top: 0em; font-size: 1.2em; font-family: 'Alata', sans-serif;">
+Results
+</div>
+
+<div style="text-align: justify; font-size: 1em; line-height: 1.7;">
+Perceived stress decreased significantly across all three groups. However, neither SciSmile nor the active-control app produced a significantly greater reduction than the waitlist condition. Mood also showed no statistically significant differences between groups or across time. The moderate, non-significant effect sizes for SciSmile suggest a possible tendency toward improved mood, but the findings do not provide evidence for a specific effect of daily smartphone-based smile training.
+</div>
+
+<hr style="width:60%;">
+
+<div style="text-align: left; padding-top: 0em; font-size: 1.2em; font-family: 'Alata', sans-serif;">
+Poster
+</div>
+
+<div style="text-align: center; margin-top: 1em; margin-bottom: 2em;">
+  <a href="pdf/Poster_SciSmile.pdf" target="_blank" style="text-decoration: none;">
+    <img src="images/Poster_SciSmile_preview.png" alt="Poster: A daily Smartphone Intervention on Stress and Mood" style="width: 72%; border: 1px solid #ddd; border-radius: 5px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  </a>
+  <div style="font-size: .8em; color: #555; margin-top: 0.5em;">Click the poster to open the full PDF</div>
+</div>
+
+<hr style="width:60%;">
+
+<div style="text-align: left; padding-top: 0em; font-size: 1.2em; font-family: 'Alata', sans-serif;">
+Preprint
+</div>
+
+<!-- Replace this notice with the preprint citation and URL once available. -->
+<div style="text-align: left; font-size: 1em; line-height: 1.7; padding: 1em; border-left: 3px solid #0F2E3D; background: rgba(15, 46, 61, 0.05);">
+The preprint is currently in preparation. A link will be added following submission.
+</div>
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+```{css}
+d-title {
+    display: none;
+  }
+```

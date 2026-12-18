@@ -1,0 +1,47 @@
+---
+title: "VR Training for MRI Anxiety"
+
+---
+
+
+<div style="text-align: center; padding-top: 2em; font-size: 2.2em; font-family: sans-serif;">
+
+VR Training for MRI Anxiety
+
+</div>
+
+```{r, echo=FALSE}
+knitr::include_graphics("images/MRI/MRI.png")
+
+```
+
+<div style="text-align: center; font-size: 0.7em; color: #666; margin-top: 0.5em; margin-bottom: 1.5em;">
+MRI scanner recorded at University Hospital Basel · Recording and VR environment by Fabian Mueller
+</div>
+
+<div style="text-align: justify; font-size: 1em; line-height: 1.7;">
+This project explores how a realistic virtual MRI environment can help people prepare for an MRI examination. The simulation reproduces the scanner room and key aspects of the procedure, allowing users to become familiar with the setting before entering the real scanner.
+
+The VR environment was created from a 360° recording at University Hospital Basel. It is intended as a preparation tool for people who experience anxiety or uncertainty about MRI examinations.
+</div>
+
+
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+```{css}
+d-title {
+    display: none;
+  }
+```
+
+
+```{css}
+table {
+  border-bottom: none !important;
+}
+
+```

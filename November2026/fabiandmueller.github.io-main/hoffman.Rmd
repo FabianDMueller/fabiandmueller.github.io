@@ -1,0 +1,82 @@
+---
+title: "Hofmann's First Ride"
+
+---
+
+
+<div style="text-align: center; padding-top: 2em; font-size: 2.2em; font-family: 'Alata', sans-serif;">
+
+Hofmann's First Ride
+
+</div>
+
+<div style="text-align: center; padding-top: 0em; font-size: 1em;">
+
+Interactive installation presented at the <a href="https://www.bhm.ch/de/ausstellungen/wechselausstellungen/rausch-extase-rush">Rausch - Extase - Rush Exhibition</a>,  <br> Historical Museum in Bern.
+<br>
+<br>
+</div>
+
+
+```{r, echo=FALSE, out.width = "100%"}
+knitr::include_graphics("images/hoffman.png")
+
+```
+<div style="text-align: center; font-size: 0.7em; color: #666; margin-top: 0.5em; margin-bottom: 1em;"> 
+   IDEA AND TECHNICAL IMPLEMENTATION: THOMAS MOLL | FILM: FABIAN MÜLLER & RAIMONDS JERMAKS | 
+RESPONSIBILITY: EXPOFORUM GMBH | CONSTRUCTION IMPLEMENTATION: HISTORICAL MUSEUM BERN
+</div>
+
+<hr style="width:60%;">
+
+
+<div style="text-align: center;font-size: .9em;">
+
+Partnering with Raimonds Jermaks (<a href="https://www.symmetric-vision.xyz/">Symmetric-Vision</a>), we created an interactive video installation based on Albert Hofmann's first LSD experience, which occurred accidentally in his laboratory in Basel. Visitors mount a bicycle and begin pedaling, which triggers a video in which the visual effects gradually intensify. The video follows the route Hofmann took on his historic bicycle ride home. <br><br>
+
+</div>
+<!-- <br style="line-height:10%;" /> -->
+
+
+```{r, echo=FALSE, out.width = "100%"}
+knitr::include_graphics("images/hoffman2.png")
+
+```
+
+
+<div style="text-align: center; padding-top: 0em; font-size: .9em;">
+
+
+</div>
+
+<hr style="width:60%;">
+
+
+<div style="text-align: center; padding-top: 0em; font-size: 1.2em; font-family: 'Alata', sans-serif;">
+Here's the full video ...
+</div>
+
+
+
+<iframe width="560" height="415" src="https://www.youtube.com/embed/VQ64lW8_v_4?si=EgxfZeJZEEbocl1N" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+<div style="text-align: center; font-size: .9em;">
+<br>
+<strong>Disclaimer:</strong> Psychedelic experiences involve far more than visual effects. This visualization is an artistic interpretation and does not claim to capture their full nature.
+</div>
+
+
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+```{css}
+d-title {
+    display: none;
+  }
+```
+
+
